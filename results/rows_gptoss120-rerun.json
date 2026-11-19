@@ -1,0 +1,359 @@
+[
+ {
+  "task": 28,
+  "template": 33,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 31,
+  "template": 33,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 67,
+  "template": 17,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 399,
+  "template": 6,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 401,
+  "template": 6,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 408,
+  "template": 22,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 410,
+  "template": 23,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 581,
+  "template": 7,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 596,
+  "template": 4,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 598,
+  "template": 4,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 610,
+  "template": 9,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 617,
+  "template": 11,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 624,
+  "template": 12,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 634,
+  "template": 15,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 638,
+  "template": 6100,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 644,
+  "template": 16,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 646,
+  "template": 19,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 651,
+  "template": 23,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 721,
+  "template": 25,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 9,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.2222222222222222,
+  "answer_only": 1.0,
+  "mean_partial": 0.2222222222222222,
+  "claimed_success": true,
+  "n_writes": 6,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 730,
+  "template": 1510,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 11,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.18181818181818182,
+  "answer_only": 1.0,
+  "mean_partial": 0.18181818181818182,
+  "claimed_success": true,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 734,
+  "template": 27,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ }
+]

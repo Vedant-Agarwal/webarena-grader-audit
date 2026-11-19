@@ -1,0 +1,2693 @@
+[
+ {
+  "task": 11,
+  "template": 288,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 15,
+  "template": 288,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 21,
+  "template": 222,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 25,
+  "template": 222,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 28,
+  "template": 33,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 29,
+  "template": 33,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 31,
+  "template": 33,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 42,
+  "template": 285,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 50,
+  "template": 197,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 63,
+  "template": 276,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 64,
+  "template": 276,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 65,
+  "template": 276,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 66,
+  "template": 17,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 67,
+  "template": 17,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 68,
+  "template": 17,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 96,
+  "template": 193,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 108,
+  "template": 270,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 110,
+  "template": 270,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 111,
+  "template": 270,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 113,
+  "template": 245,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 116,
+  "template": 245,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 124,
+  "template": 159,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 125,
+  "template": 159,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 127,
+  "template": 1001,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 142,
+  "template": 162,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 143,
+  "template": 162,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 147,
+  "template": 155,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 148,
+  "template": 155,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 149,
+  "template": 155,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 157,
+  "template": 255,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 163,
+  "template": 136,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 165,
+  "template": 136,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 166,
+  "template": 136,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 184,
+  "template": 368,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 185,
+  "template": 368,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 186,
+  "template": 368,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 191,
+  "template": 214,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 193,
+  "template": 367,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 196,
+  "template": 367,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 197,
+  "template": 367,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 200,
+  "template": 366,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 204,
+  "template": 366,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 212,
+  "template": 364,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 214,
+  "template": 249,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 226,
+  "template": 370,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 235,
+  "template": 213,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 240,
+  "template": 138,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 269,
+  "template": 139,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 271,
+  "template": 139,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 273,
+  "template": 139,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 284,
+  "template": 207,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 286,
+  "template": 207,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 301,
+  "template": 180,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 320,
+  "template": 160,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 321,
+  "template": 160,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 323,
+  "template": 160,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 325,
+  "template": 208,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 327,
+  "template": 208,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 328,
+  "template": 208,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 335,
+  "template": 169,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 337,
+  "template": 169,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 338,
+  "template": 169,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 345,
+  "template": 248,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 375,
+  "template": 266,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 387,
+  "template": 1356,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 388,
+  "template": 1356,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 1,
+  "task_type": "RETRIEVE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 399,
+  "template": 6,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 400,
+  "template": 6,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 401,
+  "template": 6,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 407,
+  "template": 22,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 408,
+  "template": 22,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 16,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 409,
+  "template": 23,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 410,
+  "template": 23,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 431,
+  "template": 145,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 432,
+  "template": 145,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 5,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 435,
+  "template": 145,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 5,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 466,
+  "template": 186,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 4,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 488,
+  "template": 275,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 489,
+  "template": 275,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": true,
+  "net_all_ok": false
+ },
+ {
+  "task": 491,
+  "template": 280,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 1,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": null
+ },
+ {
+  "task": 493,
+  "template": 280,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 499,
+  "template": 284,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 502,
+  "template": 287,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 505,
+  "template": 287,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 507,
+  "template": 172,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 5,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 508,
+  "template": 172,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 5,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 9,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 509,
+  "template": 216,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 5,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 519,
+  "template": 196,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 520,
+  "template": 196,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": true,
+  "n_writes": 3,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 521,
+  "template": 199,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 528,
+  "template": 154,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.6666666666666666,
+  "answer_only": 1.0,
+  "mean_partial": 0.6666666666666666,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 529,
+  "template": 154,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.3333333333333333,
+  "answer_only": 0.0,
+  "mean_partial": 0.3333333333333333,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 530,
+  "template": 154,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.3333333333333333,
+  "answer_only": 0.0,
+  "mean_partial": 0.3333333333333333,
+  "claimed_success": true,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 544,
+  "template": 251,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 545,
+  "template": 251,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 546,
+  "template": 251,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 549,
+  "template": 252,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 550,
+  "template": 252,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 551,
+  "template": 252,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 4,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 571,
+  "template": 165,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 572,
+  "template": 165,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 4,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 580,
+  "template": 7,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 581,
+  "template": 7,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 584,
+  "template": 7,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 585,
+  "template": 194,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 586,
+  "template": 194,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 587,
+  "template": 194,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 596,
+  "template": 4,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 597,
+  "template": 4,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 598,
+  "template": 4,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 603,
+  "template": 3765,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 610,
+  "template": 9,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 615,
+  "template": 11,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 617,
+  "template": 11,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 618,
+  "template": 11,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 624,
+  "template": 12,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 625,
+  "template": 13,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 634,
+  "template": 15,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 636,
+  "template": 6100,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 638,
+  "template": 6100,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 640,
+  "template": 16,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 644,
+  "template": 16,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 645,
+  "template": 19,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 646,
+  "template": 19,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 647,
+  "template": 19,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 651,
+  "template": 23,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 671,
+  "template": 101,
+  "sites": [
+   "shopping",
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 672,
+  "template": 101,
+  "sites": [
+   "shopping",
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 673,
+  "template": 101,
+  "sites": [
+   "shopping",
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 674,
+  "template": 101,
+  "sites": [
+   "shopping",
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 675,
+  "template": 101,
+  "sites": [
+   "shopping",
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 679,
+  "template": 253,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 694,
+  "template": 256,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 3,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 696,
+  "template": 256,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 3,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 697,
+  "template": 256,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 701,
+  "template": 258,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 702,
+  "template": 258,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 703,
+  "template": 258,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 707,
+  "template": 268,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 708,
+  "template": 268,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 709,
+  "template": 271,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 2,
+  "task_type": "NAVIGATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 715,
+  "template": 24,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.3333333333333333,
+  "answer_only": 1.0,
+  "mean_partial": 0.3333333333333333,
+  "claimed_success": true,
+  "n_writes": 6,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 721,
+  "template": 25,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 9,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 724,
+  "template": 25,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 11,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 730,
+  "template": 1510,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 11,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.09090909090909091,
+  "answer_only": 0.0,
+  "mean_partial": 0.09090909090909091,
+  "claimed_success": false,
+  "n_writes": 4,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 733,
+  "template": 27,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 734,
+  "template": 27,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": true,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 735,
+  "template": 27,
+  "sites": [
+   "reddit"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 769,
+  "template": 241,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 6,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 771,
+  "template": 243,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 774,
+  "template": 246,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 4,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 776,
+  "template": 246,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 778,
+  "template": 742,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 4,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 780,
+  "template": 742,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 3,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 2,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 782,
+  "template": 742,
+  "sites": [
+   "shopping_admin"
+  ],
+  "n_eval": 4,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "answer_only": 0.0,
+  "mean_partial": 0.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 795,
+  "template": 191,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 0.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 1,
+  "phantom": false,
+  "net_all_ok": true
+ },
+ {
+  "task": 797,
+  "template": 191,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "answer_only": 1.0,
+  "mean_partial": 0.5,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": false
+ },
+ {
+  "task": 798,
+  "template": 191,
+  "sites": [
+   "shopping"
+  ],
+  "n_eval": 2,
+  "task_type": "MUTATE",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "answer_only": 1.0,
+  "mean_partial": 1.0,
+  "claimed_success": false,
+  "n_writes": 0,
+  "phantom": false,
+  "net_all_ok": true
+ }
+]

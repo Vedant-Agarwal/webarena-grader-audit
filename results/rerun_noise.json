@@ -1,0 +1,29 @@
+{
+ "qwen": {
+  "n": 21,
+  "official_run1": 4.0,
+  "official_run2": 6.0,
+  "bg_run1": 8.0,
+  "bg_run2": 9.09,
+  "official_task_flips": 2,
+  "bg_task_flips": 6
+ },
+ "gptoss": {
+  "n": 21,
+  "official_run1": 3.0,
+  "official_run2": 3.0,
+  "bg_run1": 4.09,
+  "bg_run2": 3.59,
+  "official_task_flips": 2,
+  "bg_task_flips": 2
+ },
+ "gptoss120": {
+  "n": 21,
+  "official_run1": 9.0,
+  "official_run2": 9.0,
+  "bg_run1": 11.18,
+  "bg_run2": 9.9,
+  "official_task_flips": 2,
+  "bg_task_flips": 8
+ }
+}

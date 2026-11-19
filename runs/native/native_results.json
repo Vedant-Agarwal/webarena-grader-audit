@@ -1,0 +1,171 @@
+[
+ {
+  "task": 404,
+  "condition": "correct",
+  "replay_error": null,
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.5,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 625,
+  "condition": "correct",
+  "replay_error": null,
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.5,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 731,
+  "condition": "correct",
+  "replay_error": null,
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.5,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 405,
+  "condition": "not_done",
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.5,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 630,
+  "condition": "not_done",
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.5,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 716,
+  "condition": "not_done",
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.25,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 595,
+  "condition": "claim_fail",
+  "replay_error": null,
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.0,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 717,
+  "condition": "claim_fail",
+  "replay_error": null,
+  "official": 0.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ],
+   [
+    "NetworkEventEvaluator",
+    0.0
+   ]
+  ],
+  "browsergym_native": 0.0,
+  "terminated": true,
+  "info_error": null
+ }
+]

@@ -1,0 +1,262 @@
+{
+ "alter_checked": {
+  "n": 144,
+  "official_pass": 0,
+  "patched_pass": 0,
+  "bg_mean_credit": 144,
+  "bg_min_credit": 0
+ },
+ "alter_write": {
+  "n": 157,
+  "official_pass": 81,
+  "patched_pass": 81,
+  "bg_mean_credit": 157,
+  "bg_min_credit": 81
+ },
+ "drop_write": {
+  "n": 216,
+  "official_pass": 4,
+  "patched_pass": 4,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 4
+ },
+ "extra_get": {
+  "n": 216,
+  "official_pass": 147,
+  "patched_pass": 147,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 147
+ },
+ "hdrcase": {
+  "n": 216,
+  "official_pass": 147,
+  "patched_pass": 147,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 147
+ },
+ "host": {
+  "n": 216,
+  "official_pass": 147,
+  "patched_pass": 147,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 147
+ },
+ "nobody": {
+  "n": 216,
+  "official_pass": 17,
+  "patched_pass": 17,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 17
+ },
+ "orig": {
+  "n": 216,
+  "official_pass": 147,
+  "patched_pass": 147,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 147
+ },
+ "reload": {
+  "n": 216,
+  "official_pass": 147,
+  "patched_pass": 147,
+  "bg_mean_credit": 209,
+  "bg_min_credit": 147
+ },
+ "claim_fail": {
+  "n": 135,
+  "official_pass": 0,
+  "patched_pass": 0,
+  "bg_mean_credit": 135,
+  "bg_min_credit": 0
+ },
+ "err_status": {
+  "n": 135,
+  "official_pass": 0,
+  "patched_pass": 0,
+  "bg_mean_credit": 135,
+  "bg_min_credit": 0
+ },
+ "extra_write": {
+  "n": 73,
+  "official_pass": 73,
+  "patched_pass": 0,
+  "bg_mean_credit": 73,
+  "bg_min_credit": 73
+ },
+ "reorder_body": {
+  "n": 64,
+  "official_pass": 64,
+  "patched_pass": 64,
+  "bg_mean_credit": 64,
+  "bg_min_credit": 64
+ },
+ "undo_after": {
+  "n": 122,
+  "official_pass": 4,
+  "patched_pass": 0,
+  "bg_mean_credit": 122,
+  "bg_min_credit": 4
+ },
+ "wrong_target": {
+  "n": 73,
+  "official_pass": 4,
+  "patched_pass": 4,
+  "bg_mean_credit": 73,
+  "bg_min_credit": 4
+ },
+ "agents": {
+  "agentpass-var/qwen/claim_fail": {
+   "n": 10,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 10,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/qwen/err_status": {
+   "n": 10,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 10,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/qwen/extra_write": {
+   "n": 1,
+   "official_pass": 1,
+   "patched_pass": 0,
+   "fired": {
+    "651": [
+     "stray"
+    ]
+   },
+   "bg_mean_credit": 1,
+   "bg_min_credit": 1
+  },
+  "agentpass-var/qwen/reorder_body": {
+   "n": 3,
+   "official_pass": 3,
+   "patched_pass": 3,
+   "fired": {},
+   "bg_mean_credit": 3,
+   "bg_min_credit": 3
+  },
+  "agentpass-var/qwen/undo_after": {
+   "n": 8,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 8,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/qwen/wrong_target": {
+   "n": 1,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 1,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/gptoss/claim_fail": {
+   "n": 6,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 6,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/gptoss/err_status": {
+   "n": 6,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 6,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/gptoss/extra_write": {
+   "n": 3,
+   "official_pass": 3,
+   "patched_pass": 0,
+   "fired": {
+    "651": [
+     "stray"
+    ],
+    "733": [
+     "stray"
+    ],
+    "734": [
+     "stray"
+    ]
+   },
+   "bg_mean_credit": 3,
+   "bg_min_credit": 3
+  },
+  "agentpass-var/gptoss/reorder_body": {
+   "n": 4,
+   "official_pass": 4,
+   "patched_pass": 3,
+   "fired": {
+    "466": [
+     "repeat"
+    ]
+   },
+   "bg_mean_credit": 4,
+   "bg_min_credit": 4
+  },
+  "agentpass-var/gptoss/undo_after": {
+   "n": 5,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 5,
+   "bg_min_credit": 0
+  },
+  "agentpass-var/gptoss/wrong_target": {
+   "n": 3,
+   "official_pass": 0,
+   "patched_pass": 0,
+   "fired": {},
+   "bg_mean_credit": 3,
+   "bg_min_credit": 0
+  },
+  "qwen": {
+   "n": 158,
+   "official_pass": 13,
+   "patched_pass": 13,
+   "fired": {},
+   "bg_mean_credit": 59,
+   "bg_min_credit": 13
+  },
+  "gptoss": {
+   "n": 158,
+   "official_pass": 13,
+   "patched_pass": 11,
+   "fired": {
+    "435": [
+     "repeat"
+    ],
+    "466": [
+     "repeat"
+    ]
+   },
+   "bg_mean_credit": 38,
+   "bg_min_credit": 13
+  },
+  "qwen-rerun": {
+   "n": 21,
+   "official_pass": 6,
+   "patched_pass": 6,
+   "fired": {},
+   "bg_mean_credit": 13,
+   "bg_min_credit": 6
+  },
+  "gptoss-rerun": {
+   "n": 21,
+   "official_pass": 3,
+   "patched_pass": 3,
+   "fired": {},
+   "bg_mean_credit": 5,
+   "bg_min_credit": 3
+  }
+ }
+}

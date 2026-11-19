@@ -1,0 +1,207 @@
+{
+ "reddit": {
+  "tasks": 80,
+  "skipped": 4,
+  "errors": 0,
+  "before_already_1": 0,
+  "correct_fails_original": 33,
+  "usable": 28,
+  "extra": {
+   "n": 13,
+   "still_pass": 13,
+   "tasks_pass": [
+    404,
+    405,
+    406,
+    714,
+    716,
+    717,
+    718,
+    720,
+    721,
+    722,
+    724,
+    729,
+    730
+   ]
+  },
+  "repeat": {
+   "n": 28,
+   "still_pass": 28,
+   "tasks_pass": [
+    404,
+    405,
+    399,
+    400,
+    402,
+    403,
+    406,
+    409,
+    410,
+    580,
+    595,
+    596,
+    597,
+    598,
+    714,
+    716,
+    717,
+    718,
+    720,
+    721,
+    722,
+    724,
+    729,
+    730,
+    731,
+    732,
+    733,
+    734
+   ]
+  },
+  "overwrite": {
+   "n": 24,
+   "still_pass": 11,
+   "tasks_pass": [
+    399,
+    400,
+    402,
+    403,
+    409,
+    410,
+    580,
+    731,
+    732,
+    733,
+    734
+   ]
+  }
+ },
+ "shopping": {
+  "tasks": 19,
+  "skipped": 0,
+  "errors": 0,
+  "before_already_1": 0,
+  "correct_fails_original": 12,
+  "usable": 7,
+  "extra": {
+   "n": 5,
+   "still_pass": 5,
+   "tasks_pass": [
+    431,
+    432,
+    433,
+    434,
+    435
+   ]
+  },
+  "repeat": {
+   "n": 6,
+   "still_pass": 6,
+   "tasks_pass": [
+    467,
+    431,
+    432,
+    433,
+    434,
+    435
+   ]
+  },
+  "overwrite": {
+   "n": 6,
+   "still_pass": 6,
+   "tasks_pass": [
+    467,
+    431,
+    432,
+    433,
+    434,
+    435
+   ]
+  }
+ },
+ "shopping_admin": {
+  "tasks": 48,
+  "skipped": 0,
+  "errors": 0,
+  "before_already_1": 1,
+  "correct_fails_original": 26,
+  "usable": 21,
+  "extra": {
+   "n": 20,
+   "still_pass": 20,
+   "tasks_pass": [
+    454,
+    453,
+    455,
+    456,
+    457,
+    471,
+    472,
+    473,
+    474,
+    538,
+    539,
+    540,
+    541,
+    542,
+    769,
+    770,
+    773,
+    774,
+    775,
+    776
+   ]
+  },
+  "repeat": {
+   "n": 21,
+   "still_pass": 21,
+   "tasks_pass": [
+    454,
+    453,
+    455,
+    456,
+    457,
+    471,
+    472,
+    473,
+    474,
+    490,
+    538,
+    539,
+    540,
+    541,
+    542,
+    769,
+    770,
+    773,
+    774,
+    775,
+    776
+   ]
+  },
+  "overwrite": {
+   "n": 13,
+   "still_pass": 2,
+   "tasks_pass": [
+    490,
+    541
+   ]
+  }
+ },
+ "all": {
+  "extra": {
+   "n": 38,
+   "still_pass": 38
+  },
+  "repeat": {
+   "n": 55,
+   "still_pass": 55
+  },
+  "overwrite": {
+   "n": 43,
+   "still_pass": 19
+  },
+  "usable": 56
+ }
+}

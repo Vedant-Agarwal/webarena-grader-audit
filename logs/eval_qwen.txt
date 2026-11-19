@@ -1,0 +1,2501 @@
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Discovering completed tasks in runs/qwen
+[WebArena Verified] [INFO] Discovered 158 completed tasks: [797, 551, 338, 66, 50, 68, 701, 157, 730, 502, 166, 708, 505, 337, 798, 301, 67, 550, 709, 399, 193, 707, 672, 675, 644, 610, 273, 617, 645, 226, 674, 673, 618, 286, 401, 634, 408, 651, 235, 499, 694, 204, 409, 431, 603, 407, 400, 269, 491, 528, 521, 11, 142, 29, 519, 42, 572, 116, 586, 778, 581, 323, 111, 771, 127, 776, 544, 782, 28, 715, 143, 520, 724, 186, 529, 21, 545, 110, 580, 587, 325, 508, 702, 530, 196, 734, 31, 733, 165, 191, 65, 96, 769, 335, 597, 163, 507, 735, 197, 703, 509, 596, 795, 108, 598, 63, 64, 284, 625, 410, 212, 671, 488, 647, 640, 240, 624, 271, 615, 646, 679, 214, 489, 493, 200, 697, 696, 466, 432, 435, 638, 636, 549, 320, 571, 327, 585, 124, 184, 345, 721, 148, 387, 15, 328, 125, 780, 774, 546, 584, 321, 113, 147, 375, 149, 185, 25, 388]. Skipped 0 invalid tasks: []
+
+============================================================
+Evaluating Tasks
+============================================================
+Command: Batch Task Evaluation
+Total Tasks: 158
+============================================================
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 797
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/797/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/797/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=797, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/797/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 1/158 - Task 797
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 551
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/551/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/551/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=551, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/551/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 2/158 - Task 551
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 338
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/338/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/338/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=338, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/338/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 3/158 - Task 338
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 66
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/66/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/66/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=66, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/66/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 4/158 - Task 66
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 50
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/50/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/50/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=50, intent_template_id=197
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/50/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 5/158 - Task 50
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 68
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/68/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/68/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=68, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/68/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 6/158 - Task 68
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 701
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/701/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/701/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=701, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/701/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 7/158 - Task 701
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 157
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/157/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/157/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=157, intent_template_id=255
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/157/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 8/158 - Task 157
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 730
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/730/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/730/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=730, intent_template_id=1510
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/730/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 9/158 - Task 730
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 502
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/502/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/502/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=502, intent_template_id=287
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/502/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 10/158 - Task 502
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 166
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/166/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/166/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=166, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/166/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 11/158 - Task 166
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 708
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/708/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/708/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=708, intent_template_id=268
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/708/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 12/158 - Task 708
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 505
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/505/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/505/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=505, intent_template_id=287
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/505/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 13/158 - Task 505
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 337
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/337/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/337/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=337, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/337/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 14/158 - Task 337
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 798
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/798/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/798/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=798, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/798/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 15/158 - Task 798
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 301
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/301/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/301/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=301, intent_template_id=180
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/301/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 16/158 - Task 301
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 67
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/67/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/67/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=67, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/67/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 17/158 - Task 67
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 550
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/550/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/550/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=550, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/550/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 18/158 - Task 550
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 709
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/709/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/709/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=709, intent_template_id=271
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/709/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 19/158 - Task 709
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 399
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/399/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/399/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=399, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/399/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 20/158 - Task 399
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 193
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/193/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/193/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=193, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/193/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 21/158 - Task 193
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 707
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/707/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/707/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=707, intent_template_id=268
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/707/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 22/158 - Task 707
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 672
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/672/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/672/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=672, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/672/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 23/158 - Task 672
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 675
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/675/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/675/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=675, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/675/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 24/158 - Task 675
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 644
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/644/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/644/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=644, intent_template_id=16
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/644/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 25/158 - Task 644
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 610
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/610/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/610/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=610, intent_template_id=9
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/610/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 26/158 - Task 610
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 273
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/273/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/273/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=273, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/273/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 27/158 - Task 273
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 617
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/617/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/617/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=617, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/617/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 28/158 - Task 617
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 645
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/645/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/645/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=645, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/645/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 29/158 - Task 645
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 226
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/226/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/226/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=226, intent_template_id=370
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/226/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 30/158 - Task 226
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 674
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/674/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/674/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=674, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/674/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 31/158 - Task 674
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 673
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/673/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/673/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=673, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/673/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 32/158 - Task 673
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 618
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/618/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/618/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=618, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/618/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 33/158 - Task 618
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 286
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/286/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/286/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=286, intent_template_id=207
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/286/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 34/158 - Task 286
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 401
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/401/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/401/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=401, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/401/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 35/158 - Task 401
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 634
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/634/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/634/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=634, intent_template_id=15
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/634/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 36/158 - Task 634
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 408
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/408/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/408/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=408, intent_template_id=22
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/408/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 37/158 - Task 408
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 651
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/651/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/651/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=651, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/651/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 38/158 - Task 651
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 235
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/235/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/235/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=235, intent_template_id=213
+[WebArena Verified] [ERROR] Error during evaluation with evaluator AgentResponseEvaluator for task 235: Schema type must be 'array', got: 'null'
+Traceback (most recent call last):
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/base.py", line 68, in evaluate
+    actual_normalized = self._normalized_actual_value(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 108, in _normalized_actual_value
+    self._normalized_retrieved_data(
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 147, in _normalized_retrieved_data
+    return self.value_normalizer.normalize_array(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/value_normalizer.py", line 151, in normalize_array
+    raise ValueError(f"Schema type must be 'array', got: {schema_type!r}")
+ValueError: Schema type must be 'array', got: 'null'
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/235/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 39/158 - Task 235
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 499
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/499/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/499/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=499, intent_template_id=284
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/499/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 40/158 - Task 499
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 694
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/694/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/694/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=694, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/694/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 41/158 - Task 694
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 204
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/204/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/204/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=204, intent_template_id=366
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/204/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 42/158 - Task 204
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 409
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/409/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/409/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=409, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/409/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 43/158 - Task 409
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 431
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/431/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/431/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=431, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/431/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 44/158 - Task 431
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 603
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/603/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/603/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=603, intent_template_id=3765
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/603/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 45/158 - Task 603
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 407
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/407/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/407/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=407, intent_template_id=22
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/407/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 46/158 - Task 407
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 400
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/400/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/400/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=400, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/400/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 47/158 - Task 400
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 269
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/269/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/269/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=269, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/269/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 48/158 - Task 269
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 491
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/491/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/491/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=491, intent_template_id=280
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/491/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 49/158 - Task 491
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 528
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/528/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/528/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=528, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/528/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 50/158 - Task 528
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 521
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/521/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/521/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=521, intent_template_id=199
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/521/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 51/158 - Task 521
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 11
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/11/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/11/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=11, intent_template_id=288
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/11/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 52/158 - Task 11
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 142
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/142/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/142/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=142, intent_template_id=162
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/142/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 53/158 - Task 142
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 29
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/29/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/29/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=29, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/29/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 54/158 - Task 29
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 519
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/519/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/519/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=519, intent_template_id=196
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/519/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 55/158 - Task 519
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 42
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/42/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/42/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=42, intent_template_id=285
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/42/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 56/158 - Task 42
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 572
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/572/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/572/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=572, intent_template_id=165
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/572/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 57/158 - Task 572
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 116
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/116/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/116/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=116, intent_template_id=245
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/116/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 58/158 - Task 116
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 586
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/586/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/586/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=586, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/586/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 59/158 - Task 586
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 778
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/778/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/778/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=778, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/778/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 60/158 - Task 778
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 581
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/581/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/581/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=581, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/581/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 61/158 - Task 581
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 323
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/323/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/323/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=323, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/323/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 62/158 - Task 323
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 111
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/111/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/111/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=111, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/111/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 63/158 - Task 111
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 771
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/771/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/771/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=771, intent_template_id=243
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/771/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 64/158 - Task 771
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 127
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/127/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/127/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=127, intent_template_id=1001
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/127/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 65/158 - Task 127
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 776
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/776/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/776/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=776, intent_template_id=246
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/776/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 66/158 - Task 776
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 544
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/544/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/544/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=544, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/544/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 67/158 - Task 544
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 782
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/782/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/782/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=782, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/782/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 68/158 - Task 782
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 28
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/28/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/28/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=28, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/28/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 69/158 - Task 28
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 715
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/715/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/715/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=715, intent_template_id=24
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/715/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 70/158 - Task 715
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 143
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/143/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/143/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=143, intent_template_id=162
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/143/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 71/158 - Task 143
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 520
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/520/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/520/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=520, intent_template_id=196
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/520/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 72/158 - Task 520
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 724
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/724/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/724/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=724, intent_template_id=25
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/724/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 73/158 - Task 724
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 186
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/186/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/186/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=186, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/186/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 74/158 - Task 186
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 529
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/529/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/529/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=529, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/529/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 75/158 - Task 529
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 21
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/21/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/21/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=21, intent_template_id=222
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/21/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 76/158 - Task 21
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 545
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/545/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/545/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=545, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/545/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 77/158 - Task 545
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 110
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/110/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/110/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=110, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/110/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 78/158 - Task 110
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 580
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/580/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/580/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=580, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/580/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 79/158 - Task 580
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 587
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/587/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/587/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=587, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/587/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 80/158 - Task 587
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 325
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/325/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/325/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=325, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/325/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 81/158 - Task 325
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 508
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/508/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/508/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=508, intent_template_id=172
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/508/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 82/158 - Task 508
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 702
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/702/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/702/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=702, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/702/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 83/158 - Task 702
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 530
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/530/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/530/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=530, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/530/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 84/158 - Task 530
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 196
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/196/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/196/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=196, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/196/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 85/158 - Task 196
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 734
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/734/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/734/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=734, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/734/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 86/158 - Task 734
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 31
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/31/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/31/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=31, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/31/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 87/158 - Task 31
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 733
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/733/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/733/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=733, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/733/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 88/158 - Task 733
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 165
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/165/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/165/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=165, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/165/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 89/158 - Task 165
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 191
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/191/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/191/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=191, intent_template_id=214
+[WebArena Verified] [ERROR] Error during evaluation with evaluator AgentResponseEvaluator for task 191: Schema type must be 'array', got: 'null'
+Traceback (most recent call last):
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/base.py", line 68, in evaluate
+    actual_normalized = self._normalized_actual_value(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 108, in _normalized_actual_value
+    self._normalized_retrieved_data(
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 147, in _normalized_retrieved_data
+    return self.value_normalizer.normalize_array(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/value_normalizer.py", line 151, in normalize_array
+    raise ValueError(f"Schema type must be 'array', got: {schema_type!r}")
+ValueError: Schema type must be 'array', got: 'null'
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/191/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 90/158 - Task 191
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 65
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/65/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/65/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=65, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/65/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 91/158 - Task 65
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 96
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/96/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/96/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=96, intent_template_id=193
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/96/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 92/158 - Task 96
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 769
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/769/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/769/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=769, intent_template_id=241
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/769/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 93/158 - Task 769
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 335
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/335/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/335/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=335, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/335/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 94/158 - Task 335
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 597
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/597/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/597/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=597, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/597/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 95/158 - Task 597
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 163
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/163/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/163/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=163, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/163/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 96/158 - Task 163
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 507
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/507/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/507/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=507, intent_template_id=172
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/507/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 97/158 - Task 507
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 735
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/735/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/735/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=735, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/735/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 98/158 - Task 735
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 197
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/197/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/197/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=197, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/197/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 99/158 - Task 197
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 703
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/703/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/703/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=703, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/703/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 100/158 - Task 703
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 509
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/509/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/509/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=509, intent_template_id=216
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/509/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 101/158 - Task 509
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 596
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/596/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/596/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=596, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/596/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 102/158 - Task 596
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 795
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/795/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/795/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=795, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/795/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 103/158 - Task 795
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 108
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/108/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/108/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=108, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/108/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 104/158 - Task 108
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 598
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/598/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/598/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=598, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/598/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 105/158 - Task 598
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 63
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/63/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/63/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=63, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/63/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 106/158 - Task 63
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 64
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/64/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/64/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=64, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/64/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 107/158 - Task 64
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 284
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/284/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/284/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=284, intent_template_id=207
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/284/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 108/158 - Task 284
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 625
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/625/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/625/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=625, intent_template_id=13
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/625/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 109/158 - Task 625
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 410
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/410/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/410/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=410, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/410/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 110/158 - Task 410
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 212
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/212/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/212/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=212, intent_template_id=364
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/212/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 111/158 - Task 212
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 671
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/671/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/671/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=671, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/671/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 112/158 - Task 671
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 488
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/488/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/488/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=488, intent_template_id=275
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/488/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 113/158 - Task 488
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 647
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/647/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/647/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=647, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/647/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 114/158 - Task 647
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 640
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/640/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/640/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=640, intent_template_id=16
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/640/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 115/158 - Task 640
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 240
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/240/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/240/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=240, intent_template_id=138
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/240/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 116/158 - Task 240
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 624
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/624/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/624/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=624, intent_template_id=12
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/624/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 117/158 - Task 624
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 271
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/271/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/271/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=271, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/271/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 118/158 - Task 271
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 615
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/615/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/615/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=615, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/615/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 119/158 - Task 615
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 646
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/646/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/646/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=646, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/646/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 120/158 - Task 646
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 679
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/679/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/679/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=679, intent_template_id=253
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/679/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 121/158 - Task 679
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 214
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/214/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/214/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=214, intent_template_id=249
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/214/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 122/158 - Task 214
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 489
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/489/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/489/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=489, intent_template_id=275
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/489/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 123/158 - Task 489
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 493
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/493/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/493/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=493, intent_template_id=280
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/493/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 124/158 - Task 493
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 200
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/200/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/200/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=200, intent_template_id=366
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/200/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 125/158 - Task 200
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 697
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/697/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/697/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=697, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/697/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 126/158 - Task 697
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 696
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/696/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/696/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=696, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/696/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 127/158 - Task 696
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 466
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/466/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/466/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=466, intent_template_id=186
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/466/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 128/158 - Task 466
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 432
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/432/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/432/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=432, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/432/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 129/158 - Task 432
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 435
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/435/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/435/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=435, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/435/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 130/158 - Task 435
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 638
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/638/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/638/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=638, intent_template_id=6100
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/638/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 131/158 - Task 638
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 636
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/636/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/636/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=636, intent_template_id=6100
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/636/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 132/158 - Task 636
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 549
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/549/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/549/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=549, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/549/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 133/158 - Task 549
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 320
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/320/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/320/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=320, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/320/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 134/158 - Task 320
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 571
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/571/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/571/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=571, intent_template_id=165
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/571/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 135/158 - Task 571
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 327
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/327/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/327/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=327, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/327/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 136/158 - Task 327
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 585
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/585/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/585/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=585, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/585/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 137/158 - Task 585
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 124
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/124/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/124/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=124, intent_template_id=159
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/124/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 138/158 - Task 124
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 184
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/184/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/184/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=184, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/184/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 139/158 - Task 184
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 345
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/345/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/345/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=345, intent_template_id=248
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/345/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 140/158 - Task 345
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 721
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/721/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/721/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=721, intent_template_id=25
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/721/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 141/158 - Task 721
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 148
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/148/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/148/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=148, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/148/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 142/158 - Task 148
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 387
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/387/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/387/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=387, intent_template_id=1356
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/387/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 143/158 - Task 387
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 15
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/15/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/15/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=15, intent_template_id=288
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/15/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 144/158 - Task 15
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 328
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/328/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/328/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=328, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/328/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 145/158 - Task 328
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 125
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/125/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/125/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=125, intent_template_id=159
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/125/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 146/158 - Task 125
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 780
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/780/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/780/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=780, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/780/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 147/158 - Task 780
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 774
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/774/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/774/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=774, intent_template_id=246
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/774/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 148/158 - Task 774
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 546
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/546/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/546/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=546, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/546/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 149/158 - Task 546
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 584
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/584/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/584/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=584, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/584/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 150/158 - Task 584
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 321
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/321/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/321/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=321, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/321/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 151/158 - Task 321
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 113
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/113/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/113/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=113, intent_template_id=245
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/113/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 152/158 - Task 113
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 147
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/147/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/147/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=147, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/147/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 153/158 - Task 147
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 375
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/375/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/375/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=375, intent_template_id=266
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/375/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 154/158 - Task 375
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 149
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/149/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/149/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=149, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/149/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 155/158 - Task 149
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 185
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/185/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/185/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=185, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/185/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 156/158 - Task 185
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 25
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/25/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/25/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=25, intent_template_id=222
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/25/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 157/158 - Task 25
+[WebArena Verified] [INFO] Using config from --config: runs/qwen/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/qwen/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 388
+[WebArena Verified] [INFO] Loading agent response from file: runs/qwen/388/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/qwen/388/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=388, intent_template_id=1356
+[WebArena Verified] [INFO] Saved evaluation result to runs/qwen/388/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 158/158 - Task 388
+
+
+============================================================
+EVALUATION SUMMARY
+============================================================
+
+{
+  "timestamp": "2026-11-03T09:23:28.578028+00:00",
+  "webarena_verified_version": "1.2.3",
+  "webarena_verified_evaluator_checksum": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+  "webarena_verified_data_checksum": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30",
+  "summary": {
+    "overall": {
+      "total": 158,
+      "success_count": 13,
+      "failure_count": 143,
+      "error_count": 2,
+      "failed_or_error_count": 145
+    },
+    "per_site": {
+      "shopping": {
+        "total": 56,
+        "success_count": 3,
+        "failure_count": 51,
+        "error_count": 2,
+        "failed_or_error_count": 53,
+        "success_task_ids": [798, 96, 795],
+        "failed_task_ids": [
+          797, 338,  50, 166, 337, 301, 273, 226, 286, 431, 269, 528, 521, 142, 519, 572,
+          586, 323, 143, 520, 529,  21, 587, 325, 508, 530, 165, 335, 163, 507, 509, 284,
+          240, 271, 466, 432, 435, 320, 571, 327, 585, 124, 148, 387, 328, 125, 321, 147,
+          149,  25, 388
+        ],
+        "error_task_ids": [235, 191]
+      },
+      "shopping_admin": {
+        "total": 55,
+        "success_count": 2,
+        "failure_count": 53,
+        "error_count": 0,
+        "failed_or_error_count": 53,
+        "success_task_ids": [42, 127],
+        "failed_task_ids": [
+          551, 701, 157, 502, 708, 505, 550, 709, 193, 707, 499, 694, 204, 491,  11, 116,
+          778, 111, 771, 776, 544, 782, 186, 545, 110, 702, 196,  65, 769, 197, 703, 108,
+           63,  64, 212, 488, 679, 214, 489, 493, 200, 697, 696, 549, 184, 345,  15, 780,
+          774, 546, 113, 375, 185
+        ],
+        "error_task_ids": []
+      },
+      "reddit": {
+        "total": 42,
+        "success_count": 8,
+        "failure_count": 34,
+        "error_count": 0,
+        "failed_or_error_count": 34,
+        "success_task_ids": [644, 610, 645, 651, 580, 647, 624, 584],
+        "failed_task_ids": [
+           66,  68, 730,  67, 399, 617, 618, 401, 634, 408, 409, 603, 407, 400,  29, 581,
+           28, 715, 724, 734,  31, 733, 597, 735, 596, 598, 625, 410, 640, 615, 646, 638,
+          636, 721
+        ],
+        "error_task_ids": []
+      },
+      "reddit-shopping": {
+        "total": 5,
+        "success_count": 0,
+        "failure_count": 5,
+        "error_count": 0,
+        "failed_or_error_count": 5,
+        "success_task_ids": [],
+        "failed_task_ids": [672, 675, 674, 673, 671],
+        "error_task_ids": []
+      }
+    }
+  }
+}
+
+============================================================
+Tasks with Errors
+============================================================
+Task IDs: 191, 235
+Total: 2
+============================================================
+
+============================================================
+Evaluation Complete
+============================================================
+Results File: runs/qwen/eval_results.json
+============================================================

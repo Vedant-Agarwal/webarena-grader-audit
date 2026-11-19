@@ -1,0 +1,61 @@
+{"dir": "runs/oracle-var/alter_checked", "n": 79, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 79, "bg_min_credit": 0}
+{"dir": "runs/oracle-var/alter_write", "n": 83, "official_pass": 65, "patched_pass": 65, "fired": {}, "bg_mean_credit": 83, "bg_min_credit": 65}
+{"dir": "runs/oracle-var/drop_write", "n": 99, "official_pass": 4, "patched_pass": 4, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 4}
+{"dir": "runs/oracle-var/extra_get", "n": 99, "official_pass": 80, "patched_pass": 80, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 80}
+{"dir": "runs/oracle-var/hdrcase", "n": 99, "official_pass": 80, "patched_pass": 80, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 80}
+{"dir": "runs/oracle-var/host", "n": 99, "official_pass": 80, "patched_pass": 80, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 80}
+{"dir": "runs/oracle-var/nobody", "n": 99, "official_pass": 8, "patched_pass": 8, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 8}
+{"dir": "runs/oracle-var/orig", "n": 99, "official_pass": 80, "patched_pass": 80, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 80}
+{"dir": "runs/oracle-var/reload", "n": 99, "official_pass": 80, "patched_pass": 80, "fired": {}, "bg_mean_credit": 92, "bg_min_credit": 80}
+{"dir": "runs/oracle-var2/claim_fail", "n": 76, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 76, "bg_min_credit": 0}
+{"dir": "runs/oracle-var2/err_status", "n": 76, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 76, "bg_min_credit": 0}
+{"dir": "runs/oracle-var2/extra_write", "n": 25, "official_pass": 25, "patched_pass": 0, "fired": {"404": ["stray"], "405": ["stray"], "406": ["stray"], "407": ["stray"], "408": ["stray"], "409": ["stray"], "410": ["stray"], "650": ["stray"], "651": ["stray"], "714": ["stray"], "715": ["stray"], "716": ["stray"], "717": ["stray"], "718": ["stray"], "720": ["stray"], "721": ["stray"], "722": ["stray"], "724": ["stray"], "729": ["stray"], "730": ["stray"], "731": ["stray"], "732": ["stray"], "733": ["stray"], "734": ["stray"], "735": ["stray"]}, "bg_mean_credit": 25, "bg_min_credit": 25}
+{"dir": "runs/oracle-var2/reorder_body", "n": 14, "official_pass": 14, "patched_pass": 14, "fired": {}, "bg_mean_credit": 14, "bg_min_credit": 14}
+{"dir": "runs/oracle-var2/undo_after", "n": 72, "official_pass": 4, "patched_pass": 0, "fired": {"399": ["overwrite", "repeat"], "400": ["overwrite", "repeat"], "402": ["overwrite", "repeat"], "403": ["overwrite", "repeat"]}, "bg_mean_credit": 72, "bg_min_credit": 4}
+{"dir": "runs/oracle-var2/wrong_target", "n": 25, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 25, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var/alter_checked", "n": 24, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 24, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var/alter_write", "n": 24, "official_pass": 5, "patched_pass": 5, "fired": {}, "bg_mean_credit": 24, "bg_min_credit": 5}
+{"dir": "runs/oracle-shopping-var/drop_write", "n": 42, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var/extra_get", "n": 42, "official_pass": 19, "patched_pass": 19, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 19}
+{"dir": "runs/oracle-shopping-var/hdrcase", "n": 42, "official_pass": 19, "patched_pass": 19, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 19}
+{"dir": "runs/oracle-shopping-var/host", "n": 42, "official_pass": 19, "patched_pass": 19, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 19}
+{"dir": "runs/oracle-shopping-var/nobody", "n": 42, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var/orig", "n": 42, "official_pass": 19, "patched_pass": 19, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 19}
+{"dir": "runs/oracle-shopping-var/reload", "n": 42, "official_pass": 19, "patched_pass": 19, "fired": {}, "bg_mean_credit": 42, "bg_min_credit": 19}
+{"dir": "runs/oracle-shopping-var2/claim_fail", "n": 11, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 11, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var2/err_status", "n": 11, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 11, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var2/extra_write", "n": 8, "official_pass": 8, "patched_pass": 0, "fired": {"572": ["stray"], "573": ["stray"], "574": ["stray"], "575": ["stray"], "586": ["stray"], "587": ["stray"], "588": ["stray"], "589": ["stray"]}, "bg_mean_credit": 8, "bg_min_credit": 8}
+{"dir": "runs/oracle-shopping-var2/reorder_body", "n": 11, "official_pass": 11, "patched_pass": 11, "fired": {}, "bg_mean_credit": 11, "bg_min_credit": 11}
+{"dir": "runs/oracle-shopping-var2/undo_after", "n": 11, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 11, "bg_min_credit": 0}
+{"dir": "runs/oracle-shopping-var2/wrong_target", "n": 8, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 8, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var/alter_checked", "n": 41, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 41, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var/alter_write", "n": 50, "official_pass": 11, "patched_pass": 11, "fired": {}, "bg_mean_credit": 50, "bg_min_credit": 11}
+{"dir": "runs/oracle-admin-var/drop_write", "n": 75, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var/extra_get", "n": 75, "official_pass": 48, "patched_pass": 48, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 48}
+{"dir": "runs/oracle-admin-var/hdrcase", "n": 75, "official_pass": 48, "patched_pass": 48, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 48}
+{"dir": "runs/oracle-admin-var/host", "n": 75, "official_pass": 48, "patched_pass": 48, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 48}
+{"dir": "runs/oracle-admin-var/nobody", "n": 75, "official_pass": 9, "patched_pass": 9, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 9}
+{"dir": "runs/oracle-admin-var/orig", "n": 75, "official_pass": 48, "patched_pass": 48, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 48}
+{"dir": "runs/oracle-admin-var/reload", "n": 75, "official_pass": 48, "patched_pass": 48, "fired": {}, "bg_mean_credit": 75, "bg_min_credit": 48}
+{"dir": "runs/oracle-admin-var2/claim_fail", "n": 48, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 48, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var2/err_status", "n": 48, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 48, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var2/extra_write", "n": 40, "official_pass": 40, "patched_pass": 0, "fired": {"453": ["stray"], "454": ["stray"], "455": ["stray"], "456": ["stray"], "457": ["stray"], "471": ["stray"], "472": ["stray"], "473": ["stray"], "474": ["stray"], "492": ["stray"], "493": ["stray"], "494": ["stray"], "495": ["stray"], "501": ["stray"], "502": ["stray"], "503": ["stray"], "504": ["stray"], "505": ["stray"], "538": ["stray"], "539": ["stray"], "540": ["stray"], "541": ["stray"], "542": ["stray"], "543": ["stray"], "544": ["stray"], "545": ["stray"], "546": ["stray"], "551": ["stray"], "695": ["repeat"], "696": ["repeat"], "697": ["repeat"], "698": ["repeat"], "768": ["stray"], "769": ["stray"], "770": ["stray"], "772": ["stray"], "773": ["stray"], "774": ["stray"], "775": ["stray"], "776": ["stray"]}, "bg_mean_credit": 40, "bg_min_credit": 40}
+{"dir": "runs/oracle-admin-var2/reorder_body", "n": 39, "official_pass": 39, "patched_pass": 39, "fired": {}, "bg_mean_credit": 39, "bg_min_credit": 39}
+{"dir": "runs/oracle-admin-var2/undo_after", "n": 39, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 39, "bg_min_credit": 0}
+{"dir": "runs/oracle-admin-var2/wrong_target", "n": 40, "official_pass": 4, "patched_pass": 4, "fired": {}, "bg_mean_credit": 40, "bg_min_credit": 4}
+{"dir": "runs/agentpass-var/qwen/claim_fail", "n": 10, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 10, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/qwen/err_status", "n": 10, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 10, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/qwen/extra_write", "n": 1, "official_pass": 1, "patched_pass": 0, "fired": {"651": ["stray"]}, "bg_mean_credit": 1, "bg_min_credit": 1}
+{"dir": "runs/agentpass-var/qwen/reorder_body", "n": 3, "official_pass": 3, "patched_pass": 3, "fired": {}, "bg_mean_credit": 3, "bg_min_credit": 3}
+{"dir": "runs/agentpass-var/qwen/undo_after", "n": 8, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 8, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/qwen/wrong_target", "n": 1, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 1, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/gptoss/claim_fail", "n": 6, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 6, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/gptoss/err_status", "n": 6, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 6, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/gptoss/extra_write", "n": 3, "official_pass": 3, "patched_pass": 0, "fired": {"651": ["stray"], "733": ["stray"], "734": ["stray"]}, "bg_mean_credit": 3, "bg_min_credit": 3}
+{"dir": "runs/agentpass-var/gptoss/reorder_body", "n": 4, "official_pass": 4, "patched_pass": 3, "fired": {"466": ["repeat"]}, "bg_mean_credit": 4, "bg_min_credit": 4}
+{"dir": "runs/agentpass-var/gptoss/undo_after", "n": 5, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 5, "bg_min_credit": 0}
+{"dir": "runs/agentpass-var/gptoss/wrong_target", "n": 3, "official_pass": 0, "patched_pass": 0, "fired": {}, "bg_mean_credit": 3, "bg_min_credit": 0}
+{"dir": "runs/qwen", "n": 158, "official_pass": 13, "patched_pass": 13, "fired": {}, "bg_mean_credit": 59, "bg_min_credit": 13}
+{"dir": "runs/gptoss", "n": 158, "official_pass": 13, "patched_pass": 11, "fired": {"435": ["repeat"], "466": ["repeat"]}, "bg_mean_credit": 38, "bg_min_credit": 13}
+{"dir": "runs/qwen-rerun", "n": 21, "official_pass": 6, "patched_pass": 6, "fired": {}, "bg_mean_credit": 13, "bg_min_credit": 6}
+{"dir": "runs/gptoss-rerun", "n": 21, "official_pass": 3, "patched_pass": 3, "fired": {}, "bg_mean_credit": 5, "bg_min_credit": 3}

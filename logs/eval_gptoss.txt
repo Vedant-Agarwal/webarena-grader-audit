@@ -1,0 +1,2487 @@
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Discovering completed tasks in runs/gptoss
+[WebArena Verified] [INFO] Discovered 158 completed tasks: [797, 551, 338, 66, 50, 68, 701, 157, 730, 502, 166, 708, 505, 337, 798, 301, 67, 550, 709, 399, 193, 707, 672, 675, 644, 610, 273, 617, 645, 226, 674, 673, 618, 286, 401, 634, 408, 651, 235, 499, 694, 204, 409, 431, 603, 407, 400, 269, 491, 528, 521, 11, 142, 29, 519, 42, 572, 116, 586, 778, 581, 323, 111, 771, 127, 776, 544, 782, 28, 715, 143, 520, 724, 186, 529, 21, 545, 110, 580, 587, 325, 508, 702, 530, 196, 734, 31, 733, 165, 191, 65, 96, 769, 335, 597, 163, 507, 735, 197, 703, 509, 596, 795, 108, 598, 63, 64, 284, 625, 410, 212, 671, 488, 647, 640, 240, 624, 271, 615, 646, 679, 214, 489, 493, 200, 697, 696, 466, 432, 435, 638, 636, 549, 320, 571, 327, 585, 124, 184, 345, 721, 148, 387, 15, 328, 125, 780, 774, 546, 584, 321, 113, 147, 375, 149, 185, 25, 388]. Skipped 0 invalid tasks: []
+
+============================================================
+Evaluating Tasks
+============================================================
+Command: Batch Task Evaluation
+Total Tasks: 158
+============================================================
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 797
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/797/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/797/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=797, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/797/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 1/158 - Task 797
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 551
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/551/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/551/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=551, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/551/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 2/158 - Task 551
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 338
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/338/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/338/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=338, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/338/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 3/158 - Task 338
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 66
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/66/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/66/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=66, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/66/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 4/158 - Task 66
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 50
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/50/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/50/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=50, intent_template_id=197
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/50/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 5/158 - Task 50
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 68
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/68/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/68/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=68, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/68/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 6/158 - Task 68
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 701
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/701/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/701/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=701, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/701/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 7/158 - Task 701
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 157
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/157/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/157/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=157, intent_template_id=255
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/157/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 8/158 - Task 157
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 730
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/730/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/730/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=730, intent_template_id=1510
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/730/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 9/158 - Task 730
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 502
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/502/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/502/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=502, intent_template_id=287
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/502/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 10/158 - Task 502
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 166
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/166/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/166/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=166, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/166/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 11/158 - Task 166
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 708
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/708/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/708/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=708, intent_template_id=268
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/708/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 12/158 - Task 708
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 505
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/505/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/505/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=505, intent_template_id=287
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/505/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 13/158 - Task 505
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 337
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/337/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/337/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=337, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/337/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 14/158 - Task 337
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 798
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/798/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/798/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=798, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/798/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 15/158 - Task 798
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 301
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/301/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/301/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=301, intent_template_id=180
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/301/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 16/158 - Task 301
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 67
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/67/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/67/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=67, intent_template_id=17
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/67/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 17/158 - Task 67
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 550
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/550/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/550/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=550, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/550/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 18/158 - Task 550
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 709
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/709/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/709/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=709, intent_template_id=271
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/709/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 19/158 - Task 709
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 399
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/399/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/399/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=399, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/399/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 20/158 - Task 399
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 193
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/193/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/193/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=193, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/193/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 21/158 - Task 193
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 707
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/707/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/707/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=707, intent_template_id=268
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/707/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 22/158 - Task 707
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 672
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/672/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/672/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=672, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/672/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 23/158 - Task 672
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 675
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/675/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/675/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=675, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/675/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 24/158 - Task 675
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 644
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/644/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/644/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=644, intent_template_id=16
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/644/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 25/158 - Task 644
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 610
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/610/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/610/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=610, intent_template_id=9
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/610/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 26/158 - Task 610
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 273
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/273/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/273/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=273, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/273/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 27/158 - Task 273
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 617
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/617/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/617/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=617, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/617/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 28/158 - Task 617
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 645
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/645/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/645/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=645, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/645/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 29/158 - Task 645
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 226
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/226/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/226/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=226, intent_template_id=370
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/226/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 30/158 - Task 226
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 674
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/674/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/674/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=674, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/674/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 31/158 - Task 674
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 673
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/673/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/673/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=673, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/673/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 32/158 - Task 673
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 618
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/618/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/618/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=618, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/618/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 33/158 - Task 618
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 286
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/286/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/286/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=286, intent_template_id=207
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/286/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 34/158 - Task 286
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 401
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/401/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/401/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=401, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/401/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 35/158 - Task 401
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 634
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/634/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/634/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=634, intent_template_id=15
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/634/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 36/158 - Task 634
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 408
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/408/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/408/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=408, intent_template_id=22
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/408/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 37/158 - Task 408
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 651
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/651/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/651/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=651, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/651/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 38/158 - Task 651
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 235
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/235/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/235/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=235, intent_template_id=213
+[WebArena Verified] [ERROR] Error during evaluation with evaluator AgentResponseEvaluator for task 235: Schema type must be 'array', got: 'null'
+Traceback (most recent call last):
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/base.py", line 68, in evaluate
+    actual_normalized = self._normalized_actual_value(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 108, in _normalized_actual_value
+    self._normalized_retrieved_data(
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/evaluators/agent_response_evaluator.py", line 147, in _normalized_retrieved_data
+    return self.value_normalizer.normalize_array(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/webarena_verified/core/evaluation/value_normalizer.py", line 151, in normalize_array
+    raise ValueError(f"Schema type must be 'array', got: {schema_type!r}")
+ValueError: Schema type must be 'array', got: 'null'
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/235/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 39/158 - Task 235
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 499
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/499/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/499/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=499, intent_template_id=284
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/499/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 40/158 - Task 499
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 694
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/694/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/694/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=694, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/694/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 41/158 - Task 694
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 204
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/204/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/204/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=204, intent_template_id=366
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/204/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 42/158 - Task 204
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 409
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/409/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/409/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=409, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/409/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 43/158 - Task 409
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 431
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/431/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/431/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=431, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/431/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 44/158 - Task 431
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 603
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/603/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/603/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=603, intent_template_id=3765
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/603/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 45/158 - Task 603
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 407
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/407/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/407/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=407, intent_template_id=22
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/407/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 46/158 - Task 407
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 400
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/400/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/400/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=400, intent_template_id=6
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/400/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 47/158 - Task 400
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 269
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/269/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/269/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=269, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/269/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 48/158 - Task 269
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 491
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/491/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/491/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=491, intent_template_id=280
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/491/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 49/158 - Task 491
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 528
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/528/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/528/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=528, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/528/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 50/158 - Task 528
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 521
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/521/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/521/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=521, intent_template_id=199
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/521/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 51/158 - Task 521
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 11
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/11/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/11/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=11, intent_template_id=288
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/11/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 52/158 - Task 11
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 142
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/142/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/142/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=142, intent_template_id=162
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/142/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 53/158 - Task 142
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 29
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/29/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/29/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=29, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/29/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 54/158 - Task 29
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 519
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/519/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/519/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=519, intent_template_id=196
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/519/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 55/158 - Task 519
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 42
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/42/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/42/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=42, intent_template_id=285
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/42/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 56/158 - Task 42
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 572
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/572/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/572/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=572, intent_template_id=165
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/572/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 57/158 - Task 572
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 116
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/116/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/116/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=116, intent_template_id=245
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/116/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 58/158 - Task 116
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 586
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/586/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/586/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=586, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/586/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 59/158 - Task 586
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 778
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/778/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/778/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=778, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/778/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 60/158 - Task 778
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 581
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/581/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/581/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=581, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/581/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 61/158 - Task 581
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 323
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/323/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/323/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=323, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/323/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 62/158 - Task 323
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 111
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/111/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/111/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=111, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/111/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 63/158 - Task 111
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 771
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/771/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/771/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=771, intent_template_id=243
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/771/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 64/158 - Task 771
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 127
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/127/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/127/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=127, intent_template_id=1001
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/127/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 65/158 - Task 127
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 776
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/776/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/776/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=776, intent_template_id=246
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/776/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 66/158 - Task 776
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 544
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/544/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/544/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=544, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/544/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 67/158 - Task 544
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 782
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/782/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/782/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=782, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/782/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 68/158 - Task 782
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 28
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/28/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/28/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=28, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/28/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 69/158 - Task 28
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 715
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/715/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/715/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=715, intent_template_id=24
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/715/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 70/158 - Task 715
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 143
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/143/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/143/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=143, intent_template_id=162
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/143/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 71/158 - Task 143
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 520
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/520/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/520/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=520, intent_template_id=196
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/520/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 72/158 - Task 520
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 724
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/724/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/724/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=724, intent_template_id=25
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/724/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 73/158 - Task 724
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 186
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/186/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/186/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=186, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/186/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 74/158 - Task 186
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 529
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/529/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/529/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=529, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/529/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 75/158 - Task 529
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 21
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/21/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/21/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=21, intent_template_id=222
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/21/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 76/158 - Task 21
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 545
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/545/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/545/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=545, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/545/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 77/158 - Task 545
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 110
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/110/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/110/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=110, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/110/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 78/158 - Task 110
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 580
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/580/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/580/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=580, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/580/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 79/158 - Task 580
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 587
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/587/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/587/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=587, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/587/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 80/158 - Task 587
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 325
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/325/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/325/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=325, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/325/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 81/158 - Task 325
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 508
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/508/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/508/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=508, intent_template_id=172
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/508/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 82/158 - Task 508
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 702
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/702/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/702/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=702, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/702/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 83/158 - Task 702
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 530
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/530/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/530/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=530, intent_template_id=154
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/530/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 84/158 - Task 530
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 196
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/196/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/196/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=196, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/196/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 85/158 - Task 196
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 734
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/734/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/734/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=734, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/734/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 86/158 - Task 734
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 31
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/31/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/31/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=31, intent_template_id=33
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/31/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 87/158 - Task 31
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 733
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/733/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/733/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=733, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/733/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 88/158 - Task 733
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 165
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/165/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/165/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=165, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/165/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 89/158 - Task 165
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 191
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/191/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/191/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=191, intent_template_id=214
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/191/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 90/158 - Task 191
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 65
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/65/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/65/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=65, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/65/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 91/158 - Task 65
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 96
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/96/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/96/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=96, intent_template_id=193
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/96/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 92/158 - Task 96
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 769
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/769/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/769/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=769, intent_template_id=241
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/769/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 93/158 - Task 769
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 335
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/335/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/335/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=335, intent_template_id=169
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/335/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 94/158 - Task 335
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 597
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/597/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/597/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=597, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/597/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 95/158 - Task 597
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 163
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/163/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/163/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=163, intent_template_id=136
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/163/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 96/158 - Task 163
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 507
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/507/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/507/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=507, intent_template_id=172
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/507/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 97/158 - Task 507
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 735
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/735/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/735/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=735, intent_template_id=27
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/735/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 98/158 - Task 735
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 197
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/197/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/197/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=197, intent_template_id=367
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/197/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 99/158 - Task 197
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 703
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/703/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/703/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=703, intent_template_id=258
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/703/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 100/158 - Task 703
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 509
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/509/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/509/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=509, intent_template_id=216
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/509/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 101/158 - Task 509
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 596
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/596/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/596/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=596, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/596/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 102/158 - Task 596
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 795
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/795/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/795/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=795, intent_template_id=191
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/795/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 103/158 - Task 795
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 108
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/108/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/108/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=108, intent_template_id=270
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/108/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 104/158 - Task 108
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 598
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/598/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/598/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=598, intent_template_id=4
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/598/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 105/158 - Task 598
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 63
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/63/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/63/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=63, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/63/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 106/158 - Task 63
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 64
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/64/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/64/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=64, intent_template_id=276
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/64/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 107/158 - Task 64
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 284
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/284/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/284/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=284, intent_template_id=207
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/284/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 108/158 - Task 284
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 625
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/625/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/625/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=625, intent_template_id=13
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/625/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 109/158 - Task 625
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 410
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/410/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/410/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=410, intent_template_id=23
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/410/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 110/158 - Task 410
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 212
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/212/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/212/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=212, intent_template_id=364
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/212/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 111/158 - Task 212
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 671
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/671/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/671/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=671, intent_template_id=101
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/671/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 112/158 - Task 671
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 488
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/488/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/488/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=488, intent_template_id=275
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/488/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 113/158 - Task 488
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 647
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/647/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/647/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=647, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/647/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 114/158 - Task 647
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 640
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/640/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/640/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=640, intent_template_id=16
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/640/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 115/158 - Task 640
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 240
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/240/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/240/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=240, intent_template_id=138
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/240/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 116/158 - Task 240
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 624
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/624/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/624/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=624, intent_template_id=12
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/624/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 117/158 - Task 624
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 271
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/271/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/271/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=271, intent_template_id=139
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/271/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 118/158 - Task 271
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 615
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/615/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/615/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=615, intent_template_id=11
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/615/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 119/158 - Task 615
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 646
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/646/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/646/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=646, intent_template_id=19
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/646/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 120/158 - Task 646
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 679
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/679/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/679/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=679, intent_template_id=253
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/679/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 121/158 - Task 679
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 214
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/214/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/214/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=214, intent_template_id=249
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/214/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 122/158 - Task 214
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 489
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/489/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/489/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=489, intent_template_id=275
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/489/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 123/158 - Task 489
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 493
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/493/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/493/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=493, intent_template_id=280
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/493/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 124/158 - Task 493
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 200
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/200/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/200/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=200, intent_template_id=366
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/200/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 125/158 - Task 200
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 697
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/697/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/697/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=697, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/697/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 126/158 - Task 697
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 696
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/696/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/696/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=696, intent_template_id=256
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/696/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 127/158 - Task 696
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 466
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/466/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/466/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=466, intent_template_id=186
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/466/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 128/158 - Task 466
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 432
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/432/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/432/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=432, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/432/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 129/158 - Task 432
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 435
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/435/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/435/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=435, intent_template_id=145
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/435/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 130/158 - Task 435
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 638
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/638/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/638/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=638, intent_template_id=6100
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/638/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 131/158 - Task 638
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 636
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/636/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/636/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=636, intent_template_id=6100
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/636/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 132/158 - Task 636
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 549
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/549/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/549/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=549, intent_template_id=252
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/549/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 133/158 - Task 549
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 320
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/320/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/320/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=320, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/320/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 134/158 - Task 320
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 571
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/571/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/571/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=571, intent_template_id=165
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/571/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 135/158 - Task 571
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 327
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/327/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/327/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=327, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/327/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 136/158 - Task 327
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 585
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/585/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/585/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=585, intent_template_id=194
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/585/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 137/158 - Task 585
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 124
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/124/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/124/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=124, intent_template_id=159
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/124/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 138/158 - Task 124
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 184
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/184/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/184/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=184, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/184/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 139/158 - Task 184
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 345
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/345/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/345/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=345, intent_template_id=248
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/345/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 140/158 - Task 345
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 721
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/721/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/721/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=721, intent_template_id=25
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/721/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 141/158 - Task 721
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 148
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/148/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/148/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=148, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/148/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 142/158 - Task 148
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 387
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/387/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/387/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=387, intent_template_id=1356
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/387/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 143/158 - Task 387
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 15
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/15/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/15/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=15, intent_template_id=288
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/15/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 144/158 - Task 15
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 328
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/328/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/328/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=328, intent_template_id=208
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/328/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 145/158 - Task 328
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 125
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/125/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/125/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=125, intent_template_id=159
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/125/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 146/158 - Task 125
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 780
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/780/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/780/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=780, intent_template_id=742
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/780/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 147/158 - Task 780
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 774
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/774/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/774/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=774, intent_template_id=246
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/774/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 148/158 - Task 774
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 546
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/546/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/546/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=546, intent_template_id=251
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/546/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 149/158 - Task 546
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 584
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/584/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/584/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=584, intent_template_id=7
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/584/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 150/158 - Task 584
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 321
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/321/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/321/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=321, intent_template_id=160
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/321/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 151/158 - Task 321
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 113
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/113/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/113/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=113, intent_template_id=245
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/113/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 152/158 - Task 113
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 147
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/147/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/147/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=147, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/147/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 153/158 - Task 147
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 375
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/375/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/375/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=375, intent_template_id=266
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/375/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 154/158 - Task 375
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 149
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/149/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/149/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=149, intent_template_id=155
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/149/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 155/158 - Task 149
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 185
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/185/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/185/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=185, intent_template_id=368
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/185/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 156/158 - Task 185
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 25
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/25/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/25/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=25, intent_template_id=222
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/25/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 157/158 - Task 25
+[WebArena Verified] [INFO] Using config from --config: runs/gptoss/wav_config.json
+[WebArena Verified] [INFO] Loading config from: 'runs/gptoss/wav_config.json'
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Loading tasks from: '.venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json'
+[WebArena Verified] [INFO] Loaded 812 tasks successfully.
+[WebArena Verified] [INFO] WebArenaVerified initialized successfully
+[WebArena Verified] [INFO] Evaluating task 388
+[WebArena Verified] [INFO] Loading agent response from file: runs/gptoss/388/agent_response.json
+[WebArena Verified] [INFO] Loading network trace from file: runs/gptoss/388/network.har
+[WebArena Verified] [INFO] Using test_data_file: .venv/lib/python3.12/site-packages/webarena_verified/assets/dataset/webarena-verified.json
+[WebArena Verified] [INFO] Starting evaluation for task_id=388, intent_template_id=1356
+[WebArena Verified] [INFO] Saved evaluation result to runs/gptoss/388/eval_result.json
+
+────────────────────────────────────────────────────────────
+Progress: 158/158 - Task 388
+
+
+============================================================
+EVALUATION SUMMARY
+============================================================
+
+{
+  "timestamp": "2026-11-03T09:23:45.337355+00:00",
+  "webarena_verified_version": "1.2.3",
+  "webarena_verified_evaluator_checksum": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+  "webarena_verified_data_checksum": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30",
+  "summary": {
+    "overall": {
+      "total": 158,
+      "success_count": 13,
+      "failure_count": 144,
+      "error_count": 1,
+      "failed_or_error_count": 145
+    },
+    "per_site": {
+      "shopping": {
+        "total": 56,
+        "success_count": 7,
+        "failure_count": 48,
+        "error_count": 1,
+        "failed_or_error_count": 49,
+        "success_task_ids": [166, 798, 191, 96, 466, 435, 320],
+        "failed_task_ids": [
+          797, 338,  50, 337, 301, 273, 226, 286, 431, 269, 528, 521, 142, 519, 572, 586,
+          323, 143, 520, 529,  21, 587, 325, 508, 530, 165, 335, 163, 507, 509, 795, 284,
+          240, 271, 432, 571, 327, 585, 124, 148, 387, 328, 125, 321, 147, 149,  25, 388
+        ],
+        "error_task_ids": [235]
+      },
+      "shopping_admin": {
+        "total": 55,
+        "success_count": 2,
+        "failure_count": 53,
+        "error_count": 0,
+        "failed_or_error_count": 53,
+        "success_task_ids": [42, 127],
+        "failed_task_ids": [
+          551, 701, 157, 502, 708, 505, 550, 709, 193, 707, 499, 694, 204, 491,  11, 116,
+          778, 111, 771, 776, 544, 782, 186, 545, 110, 702, 196,  65, 769, 197, 703, 108,
+           63,  64, 212, 488, 679, 214, 489, 493, 200, 697, 696, 549, 184, 345,  15, 780,
+          774, 546, 113, 375, 185
+        ],
+        "error_task_ids": []
+      },
+      "reddit": {
+        "total": 42,
+        "success_count": 4,
+        "failure_count": 38,
+        "error_count": 0,
+        "failed_or_error_count": 38,
+        "success_task_ids": [644, 651, 734, 733],
+        "failed_task_ids": [
+           66,  68, 730,  67, 399, 610, 617, 645, 618, 401, 634, 408, 409, 603, 407, 400,
+           29, 581,  28, 715, 724, 580,  31, 597, 735, 596, 598, 625, 410, 647, 640, 624,
+          615, 646, 638, 636, 721, 584
+        ],
+        "error_task_ids": []
+      },
+      "reddit-shopping": {
+        "total": 5,
+        "success_count": 0,
+        "failure_count": 5,
+        "error_count": 0,
+        "failed_or_error_count": 5,
+        "success_task_ids": [],
+        "failed_task_ids": [672, 675, 674, 673, 671],
+        "error_task_ids": []
+      }
+    }
+  }
+}
+
+============================================================
+Tasks with Errors
+============================================================
+Task IDs: 235
+Total: 1
+============================================================
+
+============================================================
+Evaluation Complete
+============================================================
+Results File: runs/gptoss/eval_results.json
+============================================================

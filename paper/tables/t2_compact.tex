@@ -1,0 +1,26 @@
+% Compact single-column version of t2_mutants.tex (same numbers; source: tables/preview.md, results/orig_grader_summary.json)
+\begin{table}[t]
+\caption{Verdicts on the 147 correct runs and variants of them. Passes for WA-Verified, our checks (+ guards) and the
+original WebArena grader (live, 56 tasks); for BrowserGym, runs given any credit (mean credit). A sound grader passes
+the first two rows only.}
+\label{tab:variants}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Variant & $n$ & WA-V & BrowserGym & + guards & Orig.\ WA \\
+\midrule
+re-recorded (host, headers) & 588 & 588 & 588 (1.00) & 588 & -- \\
+body fields reordered & 64 & 64 & 64 (1.00) & 64 & -- \\
+\midrule
+writes removed & 143 & 0 & 143 (0.48) & 0 & -- \\
+a checked value changed & 130 & 0 & 130 (0.53) & 0 & -- \\
+write sent to another object & 69 & 0 & 69 (0.55) & 0 & -- \\
+server returns 500 & 135 & 0 & 135 (0.53) & 0 & -- \\
+agent reports FAILURE & 135 & 0 & 135 (0.53) & 0 & -- \\
+later write, wrong value & 122 & 4 & 122 (0.54) & 0 & -- \\
+same write on 2nd object & 73 & \textbf{73} & 73 (1.00) & 0 & \textbf{38/38} \\
+write sent twice & -- & -- & -- & -- & \textbf{55/55} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,362 @@
+{
+ "L01": {
+  "agent": "qwen",
+  "task": 400,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L02": {
+  "agent": "qwen",
+  "task": 724,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 18
+ },
+ "L03": {
+  "agent": "qwen",
+  "task": 769,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.16666666666666666,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L04": {
+  "agent": "qwen",
+  "task": 572,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L05": {
+  "agent": "qwen",
+  "task": 673,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 6
+ },
+ "L06": {
+  "agent": "qwen",
+  "task": 597,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L07": {
+  "agent": "gptoss",
+  "task": 435,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 5
+ },
+ "L08": {
+  "agent": "qwen",
+  "task": 580,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L09": {
+  "agent": "gptoss",
+  "task": 798,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": false,
+  "n_writes": 0
+ },
+ "L10": {
+  "agent": "gptoss",
+  "task": 520,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": true,
+  "n_writes": 3
+ },
+ "L11": {
+  "agent": "qwen",
+  "task": 617,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 4
+ },
+ "L12": {
+  "agent": "qwen",
+  "task": 675,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L13": {
+  "agent": "gptoss",
+  "task": 508,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 9
+ },
+ "L14": {
+  "agent": "qwen",
+  "task": 721,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L15": {
+  "agent": "qwen",
+  "task": 795,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": false,
+  "n_writes": 0
+ },
+ "L16": {
+  "agent": "qwen",
+  "task": 782,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.25,
+  "claimed_success": true,
+  "n_writes": 2
+ },
+ "L17": {
+  "agent": "gptoss",
+  "task": 603,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 1
+ },
+ "L18": {
+  "agent": "qwen",
+  "task": 509,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.2,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L19": {
+  "agent": "gptoss",
+  "task": 624,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L20": {
+  "agent": "gptoss",
+  "task": 694,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 3
+ },
+ "L21": {
+  "agent": "qwen",
+  "task": 493,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L22": {
+  "agent": "qwen",
+  "task": 610,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 3
+ },
+ "L23": {
+  "agent": "qwen",
+  "task": 401,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 1
+ },
+ "L24": {
+  "agent": "gptoss",
+  "task": 489,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L25": {
+  "agent": "gptoss",
+  "task": 529,
+  "stratum": "no_submit",
+  "official": 0.0,
+  "browsergym": 0.3333333333333333,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L26": {
+  "agent": "qwen",
+  "task": 674,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L27": {
+  "agent": "qwen",
+  "task": 431,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L28": {
+  "agent": "gptoss",
+  "task": 696,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 3
+ },
+ "L29": {
+  "agent": "qwen",
+  "task": 508,
+  "stratum": "phantom",
+  "official": 0.0,
+  "browsergym": 0.2,
+  "claimed_success": true,
+  "n_writes": 0
+ },
+ "L30": {
+  "agent": "gptoss",
+  "task": 644,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L31": {
+  "agent": "qwen",
+  "task": 624,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L32": {
+  "agent": "qwen",
+  "task": 735,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L33": {
+  "agent": "qwen",
+  "task": 521,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L34": {
+  "agent": "qwen",
+  "task": 647,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L35": {
+  "agent": "gptoss",
+  "task": 617,
+  "stratum": "fail_writes",
+  "official": 0.0,
+  "browsergym": 0.0,
+  "claimed_success": false,
+  "n_writes": 2
+ },
+ "L36": {
+  "agent": "qwen",
+  "task": 645,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L37": {
+  "agent": "gptoss",
+  "task": 519,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": false,
+  "n_writes": 2
+ },
+ "L38": {
+  "agent": "qwen",
+  "task": 798,
+  "stratum": "official_pass",
+  "official": 1.0,
+  "browsergym": 1.0,
+  "claimed_success": false,
+  "n_writes": 0
+ },
+ "L39": {
+  "agent": "qwen",
+  "task": 408,
+  "stratum": "partial",
+  "official": 0.0,
+  "browsergym": 0.5,
+  "claimed_success": true,
+  "n_writes": 1
+ },
+ "L40": {
+  "agent": "gptoss",
+  "task": 528,
+  "stratum": "no_submit",
+  "official": 0.0,
+  "browsergym": 0.6666666666666666,
+  "claimed_success": true,
+  "n_writes": 0
+ }
+}

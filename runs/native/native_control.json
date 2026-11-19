@@ -1,0 +1,32 @@
+[
+ {
+  "task": 27,
+  "condition": "correct",
+  "replay_error": null,
+  "official": 1.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ]
+  ],
+  "browsergym_native": 1.0,
+  "terminated": true,
+  "info_error": null
+ },
+ {
+  "task": 30,
+  "condition": "correct",
+  "replay_error": null,
+  "official": 1.0,
+  "per_evaluator": [
+   [
+    "AgentResponseEvaluator",
+    1.0
+   ]
+  ],
+  "browsergym_native": 1.0,
+  "terminated": true,
+  "info_error": null
+ }
+]

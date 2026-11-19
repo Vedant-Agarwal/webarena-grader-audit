@@ -1,0 +1,39 @@
+{
+ "qwen": {
+  "n": 158,
+  "official": 8.2,
+  "bg_har": 22.1,
+  "bg_native_est": 19.5,
+  "official_nobodies": 3.2,
+  "mutate_official_pass": 10,
+  "mutate_native_full": 2,
+  "mutate_native_credit": 49,
+  "mutate_n": 88
+ },
+ "gptoss": {
+  "n": 158,
+  "official": 8.2,
+  "bg_har": 15.7,
+  "bg_native_est": 12.4,
+  "official_nobodies": 4.4,
+  "mutate_official_pass": 7,
+  "mutate_native_full": 1,
+  "mutate_native_credit": 20,
+  "mutate_n": 88
+ },
+ "oracle-var_orig": {
+  "correct": 80,
+  "native_full": 4,
+  "native_mean": 0.492
+ },
+ "oracle-shopping-var_orig": {
+  "correct": 19,
+  "native_full": 0,
+  "native_mean": 0.484
+ },
+ "oracle-admin-var_orig": {
+  "correct": 48,
+  "native_full": 9,
+  "native_mean": 0.583
+ }
+}

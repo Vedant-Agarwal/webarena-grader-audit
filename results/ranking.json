@@ -1,0 +1,152 @@
+{
+ "n": 158,
+ "scores": {
+  "official": {
+   "qwen": 0.0823,
+   "gptoss": 0.0823,
+   "gptoss120": 0.1835,
+   "qwenmoe": 0.0506,
+   "ernie": 0.0127,
+   "qwenthink": 0.1329,
+   "mistral24": 0.0759,
+   "llama70": 0.1013
+  },
+  "browsergym": {
+   "qwen": 0.2209,
+   "gptoss": 0.1567,
+   "gptoss120": 0.2745,
+   "qwenmoe": 0.1572,
+   "ernie": 0.0422,
+   "qwenthink": 0.2112,
+   "mistral24": 0.1972,
+   "llama70": 0.1625
+  },
+  "answer_only": {
+   "qwen": 0.3671,
+   "gptoss": 0.1709,
+   "gptoss120": 0.3291,
+   "qwenmoe": 0.2089,
+   "ernie": 0.0443,
+   "qwenthink": 0.2595,
+   "mistral24": 0.2848,
+   "llama70": 0.1899
+  }
+ },
+ "order": {
+  "official": [
+   "gptoss120",
+   "qwenthink",
+   "llama70",
+   "qwen",
+   "gptoss",
+   "mistral24",
+   "qwenmoe",
+   "ernie"
+  ],
+  "browsergym": [
+   "gptoss120",
+   "qwen",
+   "qwenthink",
+   "mistral24",
+   "llama70",
+   "qwenmoe",
+   "gptoss",
+   "ernie"
+  ],
+  "answer_only": [
+   "qwen",
+   "gptoss120",
+   "mistral24",
+   "qwenthink",
+   "qwenmoe",
+   "llama70",
+   "gptoss",
+   "ernie"
+  ]
+ },
+ "kendall_tau_vs_official": {
+  "official": 0.964,
+  "browsergym": 0.607,
+  "answer_only": 0.393
+ },
+ "order_changes_official_vs_browsergym": [
+  {
+   "pair": "qwen vs gptoss",
+   "official": [
+    0.0823,
+    0.0823
+   ],
+   "browsergym": [
+    0.2209,
+    0.1567
+   ],
+   "p_a_ahead_official": 0.45,
+   "p_a_ahead_browsergym": 0.968
+  },
+  {
+   "pair": "qwen vs qwenthink",
+   "official": [
+    0.0823,
+    0.1329
+   ],
+   "browsergym": [
+    0.2209,
+    0.2112
+   ],
+   "p_a_ahead_official": 0.031,
+   "p_a_ahead_browsergym": 0.596
+  },
+  {
+   "pair": "qwen vs llama70",
+   "official": [
+    0.0823,
+    0.1013
+   ],
+   "browsergym": [
+    0.2209,
+    0.1625
+   ],
+   "p_a_ahead_official": 0.156,
+   "p_a_ahead_browsergym": 0.986
+  },
+  {
+   "pair": "gptoss vs qwenmoe",
+   "official": [
+    0.0823,
+    0.0506
+   ],
+   "browsergym": [
+    0.1567,
+    0.1572
+   ],
+   "p_a_ahead_official": 0.82,
+   "p_a_ahead_browsergym": 0.48
+  },
+  {
+   "pair": "gptoss vs mistral24",
+   "official": [
+    0.0823,
+    0.0759
+   ],
+   "browsergym": [
+    0.1567,
+    0.1972
+   ],
+   "p_a_ahead_official": 0.54,
+   "p_a_ahead_browsergym": 0.15
+  },
+  {
+   "pair": "mistral24 vs llama70",
+   "official": [
+    0.0759,
+    0.1013
+   ],
+   "browsergym": [
+    0.1972,
+    0.1625
+   ],
+   "p_a_ahead_official": 0.182,
+   "p_a_ahead_browsergym": 0.839
+  }
+ ]
+}

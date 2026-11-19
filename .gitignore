@@ -1,0 +1,19 @@
+.venv/
+.vllm_key
+# pod create/get responses contain env (ssh public keys) and server args (API key)
+pod*.json
+site_*.json
+*.log
+logs/
+__pycache__/
+# raw run logs are archived separately (see runs/README.md); small summaries are tracked
+runs/**/network.har
+archive/*.tar.gz
+.venv-native/
+
+# local run state and scratch
+start_*
+paper/*.pdf
+archive/back/
+runs/nobodies_tmp_*/
+paper/*.png

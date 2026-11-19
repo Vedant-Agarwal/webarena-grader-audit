@@ -1,0 +1,20 @@
+% Code inspection of grader implementations (BrowserGym main, webarena-verified 1.2.3, libwebarena 0.0.4), 2026-11-04.
+\begin{table}[t]
+\caption{Which graders share each defect (by code inspection). ``End state'': checks only that the required change
+is present, so other changes go unseen.}
+\label{tab:graders}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Grader & Averages checks & Drops bodies & End state only \\
+\midrule
+BrowserGym $\rightarrow$ WA-Verified & yes & yes$^{c}$ & yes \\
+WA-Verified (official) & no & no (HAR) & yes$^{a}$ \\
+WebArena, original & no & -- & yes$^{b}$ \\
+VisualWebArena & no & -- & yes \\
+WebArena-Lite (BrowserGym) & no & -- & yes \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\scriptsize $^{a}$must-not-happen checks on 3 tasks only. $^{b}$also ignores the agent's own report on write tasks. $^{c}$on its own Playwright trace.}
+\end{table}

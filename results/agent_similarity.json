@@ -1,0 +1,450 @@
+{
+ "agents": [
+  "qwen",
+  "gptoss",
+  "gptoss120",
+  "qwenmoe",
+  "qwenthink",
+  "mistral24",
+  "llama70",
+  "ernie"
+ ],
+ "n": 158,
+ "profiles": {
+  "qwen": {
+   "model": "Qwen3-32B",
+   "family": "Qwen3",
+   "kind": "dense",
+   "params": 32.8,
+   "active": 32.8,
+   "reasoning": "off",
+   "quant": "AWQ 4-bit",
+   "official": 0.082,
+   "claims_success": 0.532,
+   "phantom_per_claimed": 0.22,
+   "finish_off_site": 12,
+   "out_of_steps": 29,
+   "bad_reply_steps": 5,
+   "side_effect_runs": "4 / 43",
+   "leniency_gain": 0.1386
+  },
+  "gptoss": {
+   "model": "gpt-oss-20b",
+   "family": "gpt-oss",
+   "kind": "MoE",
+   "params": 21.0,
+   "active": 3.6,
+   "reasoning": "low",
+   "quant": "MXFP4",
+   "official": 0.082,
+   "claims_success": 0.297,
+   "phantom_per_claimed": 0.048,
+   "finish_off_site": 0,
+   "out_of_steps": 52,
+   "bad_reply_steps": 72,
+   "side_effect_runs": "9 / 32",
+   "leniency_gain": 0.0744
+  },
+  "gptoss120": {
+   "model": "gpt-oss-120b",
+   "family": "gpt-oss",
+   "kind": "MoE",
+   "params": 117.0,
+   "active": 5.1,
+   "reasoning": "low",
+   "quant": "MXFP4",
+   "official": 0.184,
+   "claims_success": 0.462,
+   "phantom_per_claimed": 0.057,
+   "finish_off_site": 0,
+   "out_of_steps": 47,
+   "bad_reply_steps": 16,
+   "side_effect_runs": "8 / 49",
+   "leniency_gain": 0.0909
+  },
+  "qwenmoe": {
+   "model": "Qwen3-30B-A3B",
+   "family": "Qwen3",
+   "kind": "MoE",
+   "params": 30.5,
+   "active": 3.3,
+   "reasoning": "off",
+   "quant": "GPTQ 4-bit",
+   "official": 0.051,
+   "claims_success": 0.519,
+   "phantom_per_claimed": 0.378,
+   "finish_off_site": 15,
+   "out_of_steps": 57,
+   "bad_reply_steps": 4,
+   "side_effect_runs": "4 / 20",
+   "leniency_gain": 0.1065
+  },
+  "qwenthink": {
+   "model": "Qwen3-32B (thinking)",
+   "family": "Qwen3",
+   "kind": "dense",
+   "params": 32.8,
+   "active": 32.8,
+   "reasoning": "on",
+   "quant": "AWQ 4-bit",
+   "official": 0.133,
+   "claims_success": 0.405,
+   "phantom_per_claimed": 0.065,
+   "finish_off_site": 2,
+   "out_of_steps": 8,
+   "bad_reply_steps": 121,
+   "side_effect_runs": "4 / 33",
+   "leniency_gain": 0.0783
+  },
+  "mistral24": {
+   "model": "Mistral-Small-3.2-24B",
+   "family": "Mistral",
+   "kind": "dense",
+   "params": 24.0,
+   "active": 24.0,
+   "reasoning": "none",
+   "quant": "bf16",
+   "official": 0.076,
+   "claims_success": 0.373,
+   "phantom_per_claimed": 0.186,
+   "finish_off_site": 1,
+   "out_of_steps": 85,
+   "bad_reply_steps": 0,
+   "side_effect_runs": "10 / 47",
+   "leniency_gain": 0.1212
+  },
+  "llama70": {
+   "model": "Llama-3.3-70B",
+   "family": "Llama",
+   "kind": "dense",
+   "params": 70.6,
+   "active": 70.6,
+   "reasoning": "none",
+   "quant": "AWQ 4-bit",
+   "official": 0.101,
+   "claims_success": 0.278,
+   "phantom_per_claimed": 0.0,
+   "finish_off_site": 1,
+   "out_of_steps": 103,
+   "bad_reply_steps": 89,
+   "side_effect_runs": "6 / 39",
+   "leniency_gain": 0.0613
+  },
+  "ernie": {
+   "model": "ERNIE-4.5-21B-A3B",
+   "family": "ERNIE",
+   "kind": "MoE",
+   "params": 21.0,
+   "active": 3.0,
+   "reasoning": "none",
+   "quant": "bf16",
+   "official": 0.013,
+   "claims_success": 0.329,
+   "phantom_per_claimed": 0.357,
+   "finish_off_site": 10,
+   "out_of_steps": 77,
+   "bad_reply_steps": 159,
+   "side_effect_runs": "2 / 7",
+   "leniency_gain": 0.0295
+  }
+ },
+ "pairs": {
+  "qwen~gptoss": {
+   "pass_kappa": 0.413,
+   "pass_jaccard": 0.3,
+   "status_agree": 0.405,
+   "route_jaccard": 0.771,
+   "route_n": 12,
+   "same_mistake": 0.649,
+   "both_fail_n": 74
+  },
+  "qwen~gptoss120": {
+   "pass_kappa": 0.516,
+   "pass_jaccard": 0.4,
+   "status_agree": 0.462,
+   "route_jaccard": 0.783,
+   "route_n": 20,
+   "same_mistake": 0.638,
+   "both_fail_n": 69
+  },
+  "qwen~qwenmoe": {
+   "pass_kappa": 0.34,
+   "pass_jaccard": 0.235,
+   "status_agree": 0.525,
+   "route_jaccard": 0.846,
+   "route_n": 13,
+   "same_mistake": 0.716,
+   "both_fail_n": 74
+  },
+  "qwen~qwenthink": {
+   "pass_kappa": 0.411,
+   "pass_jaccard": 0.308,
+   "status_agree": 0.487,
+   "route_jaccard": 0.976,
+   "route_n": 14,
+   "same_mistake": 0.686,
+   "both_fail_n": 70
+  },
+  "qwen~mistral24": {
+   "pass_kappa": 0.349,
+   "pass_jaccard": 0.25,
+   "status_agree": 0.367,
+   "route_jaccard": 0.883,
+   "route_n": 20,
+   "same_mistake": 0.634,
+   "both_fail_n": 71
+  },
+  "qwen~llama70": {
+   "pass_kappa": 0.659,
+   "pass_jaccard": 0.526,
+   "status_agree": 0.38,
+   "route_jaccard": 0.866,
+   "route_n": 23,
+   "same_mistake": 0.722,
+   "both_fail_n": 72
+  },
+  "qwen~ernie": {
+   "pass_kappa": 0.114,
+   "pass_jaccard": 0.071,
+   "status_agree": 0.386,
+   "route_jaccard": 0.75,
+   "route_n": 4,
+   "same_mistake": 0.701,
+   "both_fail_n": 77
+  },
+  "gptoss~gptoss120": {
+   "pass_kappa": 0.302,
+   "pass_jaccard": 0.235,
+   "status_agree": 0.532,
+   "route_jaccard": 0.716,
+   "route_n": 22,
+   "same_mistake": 0.803,
+   "both_fail_n": 66
+  },
+  "gptoss~qwenmoe": {
+   "pass_kappa": 0.136,
+   "pass_jaccard": 0.105,
+   "status_agree": 0.43,
+   "route_jaccard": 0.889,
+   "route_n": 9,
+   "same_mistake": 0.68,
+   "both_fail_n": 75
+  },
+  "gptoss~qwenthink": {
+   "pass_kappa": 0.214,
+   "pass_jaccard": 0.172,
+   "status_agree": 0.449,
+   "route_jaccard": 0.75,
+   "route_n": 12,
+   "same_mistake": 0.75,
+   "both_fail_n": 68
+  },
+  "gptoss~mistral24": {
+   "pass_kappa": 0.175,
+   "pass_jaccard": 0.136,
+   "status_agree": 0.367,
+   "route_jaccard": 0.679,
+   "route_n": 14,
+   "same_mistake": 0.542,
+   "both_fail_n": 72
+  },
+  "gptoss~llama70": {
+   "pass_kappa": 0.204,
+   "pass_jaccard": 0.16,
+   "status_agree": 0.354,
+   "route_jaccard": 0.797,
+   "route_n": 20,
+   "same_mistake": 0.797,
+   "both_fail_n": 69
+  },
+  "gptoss~ernie": {
+   "pass_kappa": 0.114,
+   "pass_jaccard": 0.071,
+   "status_agree": 0.481,
+   "route_jaccard": 0.917,
+   "route_n": 6,
+   "same_mistake": 0.762,
+   "both_fail_n": 80
+  },
+  "gptoss120~qwenmoe": {
+   "pass_kappa": 0.266,
+   "pass_jaccard": 0.194,
+   "status_agree": 0.5,
+   "route_jaccard": 0.735,
+   "route_n": 17,
+   "same_mistake": 0.75,
+   "both_fail_n": 68
+  },
+  "gptoss120~qwenthink": {
+   "pass_kappa": 0.48,
+   "pass_jaccard": 0.389,
+   "status_agree": 0.468,
+   "route_jaccard": 0.905,
+   "route_n": 21,
+   "same_mistake": 0.758,
+   "both_fail_n": 66
+  },
+  "gptoss120~mistral24": {
+   "pass_kappa": 0.262,
+   "pass_jaccard": 0.206,
+   "status_agree": 0.411,
+   "route_jaccard": 0.826,
+   "route_n": 23,
+   "same_mistake": 0.615,
+   "both_fail_n": 65
+  },
+  "gptoss120~llama70": {
+   "pass_kappa": 0.617,
+   "pass_jaccard": 0.5,
+   "status_agree": 0.487,
+   "route_jaccard": 0.809,
+   "route_n": 31,
+   "same_mistake": 0.797,
+   "both_fail_n": 69
+  },
+  "gptoss120~ernie": {
+   "pass_kappa": 0.042,
+   "pass_jaccard": 0.033,
+   "status_agree": 0.399,
+   "route_jaccard": 1.0,
+   "route_n": 6,
+   "same_mistake": 0.725,
+   "both_fail_n": 69
+  },
+  "qwenmoe~qwenthink": {
+   "pass_kappa": 0.442,
+   "pass_jaccard": 0.318,
+   "status_agree": 0.392,
+   "route_jaccard": 0.864,
+   "route_n": 11,
+   "same_mistake": 0.778,
+   "both_fail_n": 72
+  },
+  "qwenmoe~mistral24": {
+   "pass_kappa": 0.361,
+   "pass_jaccard": 0.25,
+   "status_agree": 0.449,
+   "route_jaccard": 0.875,
+   "route_n": 12,
+   "same_mistake": 0.603,
+   "both_fail_n": 73
+  },
+  "qwenmoe~llama70": {
+   "pass_kappa": 0.464,
+   "pass_jaccard": 0.333,
+   "status_agree": 0.563,
+   "route_jaccard": 0.853,
+   "route_n": 17,
+   "same_mistake": 0.74,
+   "both_fail_n": 73
+  },
+  "qwenmoe~ernie": {
+   "pass_kappa": 0.183,
+   "pass_jaccard": 0.111,
+   "status_agree": 0.519,
+   "route_jaccard": 1.0,
+   "route_n": 4,
+   "same_mistake": 0.827,
+   "both_fail_n": 81
+  },
+  "qwenthink~mistral24": {
+   "pass_kappa": 0.363,
+   "pass_jaccard": 0.269,
+   "status_agree": 0.285,
+   "route_jaccard": 0.938,
+   "route_n": 16,
+   "same_mistake": 0.603,
+   "both_fail_n": 68
+  },
+  "qwenthink~llama70": {
+   "pass_kappa": 0.481,
+   "pass_jaccard": 0.37,
+   "status_agree": 0.266,
+   "route_jaccard": 0.95,
+   "route_n": 20,
+   "same_mistake": 0.739,
+   "both_fail_n": 69
+  },
+  "qwenthink~ernie": {
+   "pass_kappa": 0.065,
+   "pass_jaccard": 0.045,
+   "status_agree": 0.316,
+   "route_jaccard": 1.0,
+   "route_n": 3,
+   "same_mistake": 0.795,
+   "both_fail_n": 73
+  },
+  "mistral24~llama70": {
+   "pass_kappa": 0.374,
+   "pass_jaccard": 0.273,
+   "status_agree": 0.513,
+   "route_jaccard": 0.887,
+   "route_n": 20,
+   "same_mistake": 0.588,
+   "both_fail_n": 68
+  },
+  "mistral24~ernie": {
+   "pass_kappa": -0.022,
+   "pass_jaccard": 0.0,
+   "status_agree": 0.335,
+   "route_jaccard": 1.0,
+   "route_n": 4,
+   "same_mistake": 0.6,
+   "both_fail_n": 75
+  },
+  "llama70~ernie": {
+   "pass_kappa": 0.204,
+   "pass_jaccard": 0.125,
+   "status_agree": 0.424,
+   "route_jaccard": 0.917,
+   "route_n": 6,
+   "same_mistake": 0.716,
+   "both_fail_n": 74
+  }
+ },
+ "failure_kinds": {
+  "qwen": {
+   "no_write": 54,
+   "wrong_route": 13,
+   "right_route_wrong_content": 11
+  },
+  "gptoss": {
+   "no_write": 60,
+   "right_route_wrong_content": 14,
+   "wrong_route": 7
+  },
+  "gptoss120": {
+   "no_write": 48,
+   "wrong_route": 12,
+   "right_route_wrong_content": 10
+  },
+  "qwenmoe": {
+   "no_write": 68,
+   "wrong_route": 4,
+   "right_route_wrong_content": 9
+  },
+  "qwenthink": {
+   "no_write": 61,
+   "right_route_wrong_content": 10,
+   "wrong_route": 2
+  },
+  "mistral24": {
+   "right_route_wrong_content": 17,
+   "no_write": 46,
+   "wrong_route": 13
+  },
+  "llama70": {
+   "no_write": 50,
+   "right_route_wrong_content": 16,
+   "wrong_route": 8
+  },
+  "ernie": {
+   "no_write": 81,
+   "right_route_wrong_content": 3,
+   "wrong_route": 3
+  }
+ },
+ "no_agent_passes": 114,
+ "every_agent_passes": 0,
+ "every_agent_passes_ids": []
+}

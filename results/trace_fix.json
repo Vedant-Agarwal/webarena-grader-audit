@@ -1,0 +1,274 @@
+[
+ {
+  "task": 404,
+  "condition": "correct",
+  "native_recorded": 0.5,
+  "bg_mean_shipped": 0.5,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 1.0,
+  "official_fixed": 1.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ]
+  ]
+ },
+ {
+  "task": 625,
+  "condition": "correct",
+  "native_recorded": 0.5,
+  "bg_mean_shipped": 0.5,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 1.0,
+  "official_fixed": 1.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ]
+  ]
+ },
+ {
+  "task": 731,
+  "condition": "correct",
+  "native_recorded": 0.5,
+  "bg_mean_shipped": 0.5,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 1.0,
+  "official_fixed": 1.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ]
+  ]
+ },
+ {
+  "task": 405,
+  "condition": "not_done",
+  "native_recorded": 0.5,
+  "bg_mean_shipped": 0.5,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 0.5,
+  "official_fixed": 0.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ]
+ },
+ {
+  "task": 630,
+  "condition": "not_done",
+  "native_recorded": 0.5,
+  "bg_mean_shipped": 0.5,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 0.5,
+  "official_fixed": 0.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ]
+ },
+ {
+  "task": 716,
+  "condition": "not_done",
+  "native_recorded": 0.25,
+  "bg_mean_shipped": 0.25,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 0.25,
+  "official_fixed": 0.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    1.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ]
+ },
+ {
+  "task": 595,
+  "condition": "claim_fail",
+  "native_recorded": 0.0,
+  "bg_mean_shipped": 0.0,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 0.5,
+  "official_fixed": 0.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    0.0
+   ],
+   [
+    "Network",
+    1.0
+   ]
+  ]
+ },
+ {
+  "task": 717,
+  "condition": "claim_fail",
+  "native_recorded": 0.0,
+  "bg_mean_shipped": 0.0,
+  "official_shipped": 0.0,
+  "per_evaluator_shipped": [
+   [
+    "AgentRe",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ],
+   [
+    "Network",
+    0.0
+   ]
+  ],
+  "bg_mean_fixed": 0.8,
+  "official_fixed": 0.0,
+  "per_evaluator_fixed": [
+   [
+    "AgentRe",
+    0.0
+   ],
+   [
+    "Network",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ],
+   [
+    "Network",
+    1.0
+   ]
+  ]
+ }
+]

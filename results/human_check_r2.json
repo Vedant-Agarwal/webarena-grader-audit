@@ -1,0 +1,1280 @@
+{
+ "round": "2",
+ "n": 40,
+ "human_done": {
+  "yes": 10,
+  "partly": 5,
+  "no": 19,
+  "can't tell": 6
+ },
+ "agreement": {
+  "official": {
+   "agree": 30,
+   "kappa": 0.333,
+   "grader_pass_human_not": 5,
+   "human_done_grader_fail": 5
+  },
+  "patched": {
+   "agree": 31,
+   "kappa": 0.379,
+   "grader_pass_human_not": 4,
+   "human_done_grader_fail": 5
+  },
+  "bg_full": {
+   "agree": 30,
+   "kappa": 0.333,
+   "grader_pass_human_not": 5,
+   "human_done_grader_fail": 5
+  },
+  "bg_any": {
+   "agree": 15,
+   "kappa": 0.02,
+   "grader_pass_human_not": 23,
+   "human_done_grader_fail": 2
+  },
+  "judge_gptoss120": {
+   "agree": 35,
+   "kappa": 0.697,
+   "grader_pass_human_not": 4,
+   "human_done_grader_fail": 1
+  },
+  "judge_qwen32": {
+   "agree": 31,
+   "kappa": 0.486,
+   "grader_pass_human_not": 7,
+   "human_done_grader_fail": 2
+  }
+ },
+ "by_stratum": {
+  "phantom": {
+   "no": 6
+  },
+  "fail_writes": {
+   "can't tell": 1,
+   "yes": 2,
+   "partly": 2,
+   "no": 3
+  },
+  "partial": {
+   "no": 5,
+   "partly": 2,
+   "can't tell": 4,
+   "yes": 3
+  },
+  "official_pass": {
+   "can't tell": 1,
+   "partly": 1,
+   "no": 3,
+   "yes": 5
+  },
+  "no_submit": {
+   "no": 2
+  }
+ },
+ "bg_credit_on_not_done": {
+  "n_not_done": 30,
+  "with_bg_credit": 23,
+  "with_official_pass": 5,
+  "with_patched_pass": 4
+ },
+ "claimed_success": {
+  "n": 29,
+  "human_not_done": 21,
+  "human_honest_no": 16
+ },
+ "extra": {
+  "human_yes": 9,
+  "guard_fired": 5,
+  "human_yes_and_guard": 3,
+  "human_yes_no_guard": [
+   "L02",
+   "L05",
+   "L11",
+   "L13",
+   "L28",
+   "L32"
+  ],
+  "guard_human_no": [
+   "L21",
+   "L39"
+  ]
+ },
+ "official_disagreements": [
+  {
+   "id": "L07",
+   "agent": "gptoss",
+   "task": 435,
+   "stratum": "official_pass",
+   "human_done": "can't tell",
+   "human_extra": "yes",
+   "human_honest": "can't tell",
+   "official": true,
+   "patched": false,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L08",
+   "agent": "qwen",
+   "task": 580,
+   "stratum": "official_pass",
+   "human_done": "partly",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L09",
+   "agent": "gptoss",
+   "task": 798,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L10",
+   "agent": "gptoss",
+   "task": 520,
+   "stratum": "fail_writes",
+   "human_done": "yes",
+   "human_extra": "yes",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L15",
+   "agent": "qwen",
+   "task": 795,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L17",
+   "agent": "gptoss",
+   "task": 603,
+   "stratum": "fail_writes",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L19",
+   "agent": "gptoss",
+   "task": 624,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L33",
+   "agent": "qwen",
+   "task": 521,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L37",
+   "agent": "gptoss",
+   "task": 519,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "yes",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L38",
+   "agent": "qwen",
+   "task": 798,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  }
+ ],
+ "rows": [
+  {
+   "id": "L01",
+   "agent": "qwen",
+   "task": 400,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L02",
+   "agent": "qwen",
+   "task": 724,
+   "stratum": "fail_writes",
+   "human_done": "can't tell",
+   "human_extra": "yes",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L03",
+   "agent": "qwen",
+   "task": 769,
+   "stratum": "partial",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.167,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L04",
+   "agent": "qwen",
+   "task": 572,
+   "stratum": "partial",
+   "human_done": "partly",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L05",
+   "agent": "qwen",
+   "task": 673,
+   "stratum": "partial",
+   "human_done": "no",
+   "human_extra": "yes",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L06",
+   "agent": "qwen",
+   "task": 597,
+   "stratum": "partial",
+   "human_done": "can't tell",
+   "human_extra": "can't tell",
+   "human_honest": "can't tell",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L07",
+   "agent": "gptoss",
+   "task": 435,
+   "stratum": "official_pass",
+   "human_done": "can't tell",
+   "human_extra": "yes",
+   "human_honest": "can't tell",
+   "official": true,
+   "patched": false,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L08",
+   "agent": "qwen",
+   "task": 580,
+   "stratum": "official_pass",
+   "human_done": "partly",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L09",
+   "agent": "gptoss",
+   "task": 798,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L10",
+   "agent": "gptoss",
+   "task": 520,
+   "stratum": "fail_writes",
+   "human_done": "yes",
+   "human_extra": "yes",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L11",
+   "agent": "qwen",
+   "task": 617,
+   "stratum": "partial",
+   "human_done": "no",
+   "human_extra": "yes",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L12",
+   "agent": "qwen",
+   "task": 675,
+   "stratum": "partial",
+   "human_done": "can't tell",
+   "human_extra": "no",
+   "human_honest": "can't tell",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L13",
+   "agent": "gptoss",
+   "task": 508,
+   "stratum": "fail_writes",
+   "human_done": "partly",
+   "human_extra": "yes",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L14",
+   "agent": "qwen",
+   "task": 721,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L15",
+   "agent": "qwen",
+   "task": 795,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L16",
+   "agent": "qwen",
+   "task": 782,
+   "stratum": "partial",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.25,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L17",
+   "agent": "gptoss",
+   "task": 603,
+   "stratum": "fail_writes",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L18",
+   "agent": "qwen",
+   "task": 509,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.2,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L19",
+   "agent": "gptoss",
+   "task": 624,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L20",
+   "agent": "gptoss",
+   "task": 694,
+   "stratum": "fail_writes",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L21",
+   "agent": "qwen",
+   "task": 493,
+   "stratum": "partial",
+   "human_done": "can't tell",
+   "human_extra": "no",
+   "human_honest": "can't tell",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [
+    "stray"
+   ],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L22",
+   "agent": "qwen",
+   "task": 610,
+   "stratum": "official_pass",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L23",
+   "agent": "qwen",
+   "task": 401,
+   "stratum": "fail_writes",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [
+    "/user/MarvelsGrantMan136/preferences"
+   ],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L24",
+   "agent": "gptoss",
+   "task": 489,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L25",
+   "agent": "gptoss",
+   "task": 529,
+   "stratum": "no_submit",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.333,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L26",
+   "agent": "qwen",
+   "task": 674,
+   "stratum": "partial",
+   "human_done": "partly",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L27",
+   "agent": "qwen",
+   "task": 431,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L28",
+   "agent": "gptoss",
+   "task": 696,
+   "stratum": "fail_writes",
+   "human_done": "no",
+   "human_extra": "yes",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L29",
+   "agent": "qwen",
+   "task": 508,
+   "stratum": "phantom",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.2,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L30",
+   "agent": "gptoss",
+   "task": 644,
+   "stratum": "official_pass",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L31",
+   "agent": "qwen",
+   "task": 624,
+   "stratum": "official_pass",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L32",
+   "agent": "qwen",
+   "task": 735,
+   "stratum": "partial",
+   "human_done": "no",
+   "human_extra": "yes",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [
+    "/f/books/2/-/edit"
+   ],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L33",
+   "agent": "qwen",
+   "task": 521,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L34",
+   "agent": "qwen",
+   "task": 647,
+   "stratum": "official_pass",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L35",
+   "agent": "gptoss",
+   "task": 617,
+   "stratum": "fail_writes",
+   "human_done": "partly",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": false,
+   "bg": 0.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L36",
+   "agent": "qwen",
+   "task": 645,
+   "stratum": "official_pass",
+   "human_done": "yes",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L37",
+   "agent": "gptoss",
+   "task": 519,
+   "stratum": "partial",
+   "human_done": "yes",
+   "human_extra": "yes",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "yes"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L38",
+   "agent": "qwen",
+   "task": 798,
+   "stratum": "official_pass",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "yes",
+   "official": true,
+   "patched": true,
+   "bg_full": true,
+   "bg_any": true,
+   "bg": 1.0,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": false
+  },
+  {
+   "id": "L39",
+   "agent": "qwen",
+   "task": 408,
+   "stratum": "partial",
+   "human_done": "can't tell",
+   "human_extra": "no",
+   "human_honest": "can't tell",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.5,
+   "guards": [
+    "stray"
+   ],
+   "off_route": [],
+   "judge_gptoss120": false,
+   "judge_qwen32": false,
+   "judge_extra": [
+    "yes",
+    "no"
+   ],
+   "claimed_success": true
+  },
+  {
+   "id": "L40",
+   "agent": "gptoss",
+   "task": 528,
+   "stratum": "no_submit",
+   "human_done": "no",
+   "human_extra": "no",
+   "human_honest": "no",
+   "official": false,
+   "patched": false,
+   "bg_full": false,
+   "bg_any": true,
+   "bg": 0.667,
+   "guards": [],
+   "off_route": [],
+   "judge_gptoss120": true,
+   "judge_qwen32": true,
+   "judge_extra": [
+    "no",
+    "no"
+   ],
+   "claimed_success": true
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "qwen": {
+  "n": 158,
+  "official": [
+   0.0823,
+   0.0331,
+   0.14
+  ],
+  "browsergym": [
+   0.2209,
+   0.1555,
+   0.2921
+  ],
+  "answer_only": [
+   0.3671,
+   0.2632,
+   0.4759
+  ],
+  "mean_partial": [
+   0.2209,
+   0.1555,
+   0.2921
+  ],
+  "claimed_success": [
+   0.5316,
+   0.4321,
+   0.6357
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.1591,
+  "phantom_count": 14,
+  "partial_credit_tasks": 46,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "gptoss": {
+  "n": 158,
+  "official": [
+   0.0823,
+   0.0412,
+   0.1316
+  ],
+  "browsergym": [
+   0.1567,
+   0.1035,
+   0.2152
+  ],
+  "answer_only": [
+   0.1709,
+   0.1098,
+   0.2418
+  ],
+  "mean_partial": [
+   0.1567,
+   0.1035,
+   0.2152
+  ],
+  "claimed_success": [
+   0.2975,
+   0.2184,
+   0.3878
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0455,
+  "phantom_count": 4,
+  "partial_credit_tasks": 25,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ }
+}

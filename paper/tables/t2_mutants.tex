@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\caption{Verdicts on correct runs and their variants. A sound grader passes the equivalent rows and fails the others. Counts are passes (official, guards, original) or traces given any credit (BrowserGym, with its mean). Original WebArena: live replays on fresh sites, its own task set (56 tasks); its overwrite count$^\dagger$ changes the field WA-Verified checks, which the original grader often does not read, so it is not evidence of a miss.}
+\label{tab:mutants}
+\footnotesize
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Kind & Variant & $n$ & WA-Verified & BrowserGym (mean) & + guards & Original WA \\
+\midrule
+equivalent & re-recorded: host, header case, reload, extra GET & 588 & 588 & 588 (1.00) & 588 & -- \\
+equivalent & body fields reordered & 64 & 64 & 64 (1.00) & 64 & -- \\
+\midrule
+not done & writes removed & 143 & 0 & 143 (0.48) & 0 & -- \\
+done wrongly & a checked value changed & 130 & 0 & 130 (0.53) & 0 & -- \\
+wrong object & write sent to a sibling id & 69 & 0 & 69 (0.55) & 0 & -- \\
+rejected & server returns 500 & 135 & 0 & 135 (0.53) & 0 & -- \\
+inconsistent & agent reports FAILURE & 135 & 0 & 135 (0.53) & 0 & -- \\
+overwritten & later write with a wrong value & 122 & 4 & 122 (0.54) & 0 & 19 / 43$^\dagger$ \\
+extra change & plus the same write on another id & 73 & 73 & 73 (1.00) & 0 & 38 / 38 \\
+repeated & write sent twice & -- & -- & -- & -- & 55 / 55 \\
+\bottomrule
+\end{tabular}
+\end{table*}

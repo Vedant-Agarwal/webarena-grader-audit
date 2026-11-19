@@ -1,0 +1,121 @@
+{
+ "B": 10000,
+ "templates": 78,
+ "tau": 0.6071428571428571,
+ "tau_ci": [
+  0.35714285714285715,
+  0.8928571428571429
+ ],
+ "swaps": 5,
+ "swaps_ci": [
+  1,
+  9
+ ],
+ "p_tau_below_1": 0.9981,
+ "p_any_swap": 0.9929,
+ "rank_official": {
+  "gptoss120": 1,
+  "qwenthink": 2,
+  "llama70": 3,
+  "qwen": 4,
+  "gptoss": 4,
+  "mistral24": 6,
+  "qwenmoe": 7,
+  "ernie": 8
+ },
+ "rank_bg": {
+  "gptoss120": 1,
+  "qwenthink": 3,
+  "llama70": 5,
+  "qwen": 2,
+  "gptoss": 7,
+  "mistral24": 4,
+  "qwenmoe": 6,
+  "ernie": 8
+ },
+ "rank_ci": {
+  "gptoss120": {
+   "official": [
+    1,
+    2
+   ],
+   "bg": [
+    1,
+    2
+   ]
+  },
+  "qwenthink": {
+   "official": [
+    1,
+    4
+   ],
+   "bg": [
+    2,
+    5
+   ]
+  },
+  "llama70": {
+   "official": [
+    2,
+    6
+   ],
+   "bg": [
+    3,
+    7
+   ]
+  },
+  "qwen": {
+   "official": [
+    3,
+    7
+   ],
+   "bg": [
+    1,
+    4
+   ]
+  },
+  "gptoss": {
+   "official": [
+    2,
+    7
+   ],
+   "bg": [
+    3,
+    7
+   ]
+  },
+  "mistral24": {
+   "official": [
+    3,
+    7
+   ],
+   "bg": [
+    2,
+    6
+   ]
+  },
+  "qwenmoe": {
+   "official": [
+    4,
+    7
+   ],
+   "bg": [
+    4,
+    7
+   ]
+  },
+  "ernie": {
+   "official": [
+    7,
+    8
+   ],
+   "bg": [
+    8,
+    8
+   ]
+  }
+ },
+ "llama_drop": 0.9436,
+ "llama_3_to_5": 0.1844,
+ "llama_drop2": 0.7396
+}

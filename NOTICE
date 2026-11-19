@@ -1,0 +1,10 @@
+Code in this repository is MIT licensed (LICENSE). Third-party material keeps its own license:
+
+- data/wav.json and the task ids in data/: task definitions from WebArena-Verified
+  (PyPI package webarena-verified 1.2.3, Apache-2.0).
+- data/full-812-v1.jsonl: fixed-action solutions from Lexmount/LexBench-WebArena-Replay (Apache-2.0).
+- Graders under test are installed from PyPI and not copied here: webarena-verified 1.2.3 (Apache-2.0),
+  browsergym-webarena-verified 0.14.3 (Apache-2.0), libwebarena 0.0.4 (Apache-2.0).
+- Run recordings contain pages and data of the WebArena site images (OneStopShop, Postmill, Magento sample
+  data). Accounts, e-mail addresses and passwords that appear in them are the public test fixtures of those
+  images, not real credentials.

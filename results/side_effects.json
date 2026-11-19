@@ -1,0 +1,576 @@
+{
+ "qwen": {
+  "mutate": 85,
+  "with_writes": 43,
+  "overwrite": 0,
+  "stray": 4,
+  "repeat": 0,
+  "any_guard": 4,
+  "off_route": 5,
+  "any": 9,
+  "tasks": {
+   "401": {
+    "guards": [],
+    "off_route": [
+     "/user/MarvelsGrantMan136/preferences"
+    ],
+    "official": 0.0
+   },
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "408": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "493": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "646": {
+    "guards": [],
+    "off_route": [
+     "/create_forum"
+    ],
+    "official": 0.0
+   },
+   "715": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "733": {
+    "guards": [],
+    "off_route": [
+     "/f/books/2/-/edit"
+    ],
+    "official": 0.0
+   },
+   "735": {
+    "guards": [],
+    "off_route": [
+     "/f/books/2/-/edit"
+    ],
+    "official": 0.0
+   },
+   "797": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/26/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "gptoss": {
+  "mutate": 85,
+  "with_writes": 32,
+  "overwrite": 2,
+  "stray": 3,
+  "repeat": 6,
+  "any_guard": 9,
+  "off_route": 2,
+  "any": 11,
+  "tasks": {
+   "408": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "432": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "435": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "466": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "519": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "520": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "571": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/"
+    ],
+    "official": 0.0
+   },
+   "572": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "715": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "730": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "795": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/27/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "gptoss120": {
+  "mutate": 85,
+  "with_writes": 49,
+  "overwrite": 2,
+  "stray": 4,
+  "repeat": 4,
+  "any_guard": 8,
+  "off_route": 5,
+  "any": 13,
+  "tasks": {
+   "400": {
+    "guards": [],
+    "off_route": [
+     "/user/MarvelsGrantMan136/preferences",
+     "/user/MarvelsGrantMan136/preferences"
+    ],
+    "official": 0.0
+   },
+   "401": {
+    "guards": [],
+    "off_route": [
+     "/user/MarvelsGrantMan136/preferences"
+    ],
+    "official": 0.0
+   },
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "519": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "520": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "571": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "572": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "715": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "724": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "730": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "733": {
+    "guards": [],
+    "off_route": [
+     "/f/cmu_lti/8/-/edit"
+    ],
+    "official": 0.0
+   },
+   "734": {
+    "guards": [],
+    "off_route": [
+     "/f/cmu_lti/8/-/edit"
+    ],
+    "official": 0.0
+   },
+   "797": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/26/",
+     "/customer/address/formPost/id/26/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "qwenmoe": {
+  "mutate": 85,
+  "with_writes": 20,
+  "overwrite": 2,
+  "stray": 1,
+  "repeat": 3,
+  "any_guard": 4,
+  "off_route": 2,
+  "any": 6,
+  "tasks": {
+   "401": {
+    "guards": [],
+    "off_route": [
+     "/f/books/59421/-/comment/1/edit"
+    ],
+    "official": 0.0
+   },
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "435": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "519": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "520": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "571": {
+    "guards": [],
+    "off_route": [
+     "/customer/account/editPost/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "qwenthink": {
+  "mutate": 85,
+  "with_writes": 33,
+  "overwrite": 0,
+  "stray": 3,
+  "repeat": 1,
+  "any_guard": 4,
+  "off_route": 1,
+  "any": 5,
+  "tasks": {
+   "399": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "408": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "721": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "724": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "797": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/26/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "mistral24": {
+  "mutate": 85,
+  "with_writes": 47,
+  "overwrite": 1,
+  "stray": 6,
+  "repeat": 4,
+  "any_guard": 10,
+  "off_route": 5,
+  "any": 13,
+  "tasks": {
+   "399": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "401": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [
+     "/user/MarvelsGrantMan136/account"
+    ],
+    "official": 1.0
+   },
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "408": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "493": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "505": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "551": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "715": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "724": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "730": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [
+     "/cv/2561468.json",
+     "/cv/2561349.json",
+     "/cv/2543604.json"
+    ],
+    "official": 0.0
+   },
+   "735": {
+    "guards": [],
+    "off_route": [
+     "/f/books/2/-/edit"
+    ],
+    "official": 0.0
+   },
+   "797": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/26/"
+    ],
+    "official": 0.0
+   },
+   "798": {
+    "guards": [],
+    "off_route": [
+     "/customer/address/formPost/id/26/"
+    ],
+    "official": 0.0
+   }
+  }
+ },
+ "llama70": {
+  "mutate": 85,
+  "with_writes": 39,
+  "overwrite": 0,
+  "stray": 5,
+  "repeat": 1,
+  "any_guard": 6,
+  "off_route": 1,
+  "any": 7,
+  "tasks": {
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "408": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "493": {
+    "guards": [],
+    "off_route": [
+     "/admin/sales/order/commentsHistory/order_id/299/"
+    ],
+    "official": 0.0
+   },
+   "519": {
+    "guards": [
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   },
+   "715": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "724": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "730": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   }
+  }
+ },
+ "ernie": {
+  "mutate": 85,
+  "with_writes": 7,
+  "overwrite": 1,
+  "stray": 1,
+  "repeat": 1,
+  "any_guard": 2,
+  "off_route": 0,
+  "any": 2,
+  "tasks": {
+   "407": {
+    "guards": [
+     "stray"
+    ],
+    "off_route": [],
+    "official": 0.0
+   },
+   "519": {
+    "guards": [
+     "overwrite",
+     "repeat"
+    ],
+    "off_route": [],
+    "official": 1.0
+   }
+  }
+ }
+}

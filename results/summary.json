@@ -1,0 +1,274 @@
+{
+ "qwen": {
+  "n": 158,
+  "official": [
+   0.0823,
+   0.0331,
+   0.14
+  ],
+  "browsergym": [
+   0.2209,
+   0.1555,
+   0.2921
+  ],
+  "answer_only": [
+   0.3671,
+   0.2632,
+   0.4759
+  ],
+  "mean_partial": [
+   0.2209,
+   0.1555,
+   0.2921
+  ],
+  "claimed_success": [
+   0.5316,
+   0.4321,
+   0.6357
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.125,
+  "phantom_count": 11,
+  "mutate_claimed_success": 50,
+  "partial_credit_tasks": 46,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "gptoss": {
+  "n": 158,
+  "official": [
+   0.0823,
+   0.0412,
+   0.1316
+  ],
+  "browsergym": [
+   0.1567,
+   0.1035,
+   0.2152
+  ],
+  "answer_only": [
+   0.1709,
+   0.1098,
+   0.2418
+  ],
+  "mean_partial": [
+   0.1567,
+   0.1035,
+   0.2152
+  ],
+  "claimed_success": [
+   0.2975,
+   0.2184,
+   0.3878
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0114,
+  "phantom_count": 1,
+  "mutate_claimed_success": 21,
+  "partial_credit_tasks": 25,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "gptoss120": {
+  "n": 158,
+  "official": [
+   0.1835,
+   0.1141,
+   0.2617
+  ],
+  "browsergym": [
+   0.2745,
+   0.1984,
+   0.3571
+  ],
+  "answer_only": [
+   0.3291,
+   0.2375,
+   0.4214
+  ],
+  "mean_partial": [
+   0.2745,
+   0.1984,
+   0.3571
+  ],
+  "claimed_success": [
+   0.462,
+   0.3636,
+   0.5576
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0227,
+  "phantom_count": 2,
+  "mutate_claimed_success": 35,
+  "partial_credit_tasks": 29,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "qwenmoe": {
+  "n": 158,
+  "official": [
+   0.0506,
+   0.0131,
+   0.0958
+  ],
+  "browsergym": [
+   0.1572,
+   0.1029,
+   0.2191
+  ],
+  "answer_only": [
+   0.2089,
+   0.129,
+   0.2994
+  ],
+  "mean_partial": [
+   0.1572,
+   0.1029,
+   0.2191
+  ],
+  "claimed_success": [
+   0.519,
+   0.4194,
+   0.625
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.1591,
+  "phantom_count": 14,
+  "mutate_claimed_success": 37,
+  "partial_credit_tasks": 33,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "qwenthink": {
+  "n": 158,
+  "official": [
+   0.1329,
+   0.0696,
+   0.2013
+  ],
+  "browsergym": [
+   0.2112,
+   0.141,
+   0.2833
+  ],
+  "answer_only": [
+   0.2595,
+   0.1751,
+   0.3487
+  ],
+  "mean_partial": [
+   0.2112,
+   0.141,
+   0.2833
+  ],
+  "claimed_success": [
+   0.4051,
+   0.3054,
+   0.5114
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0227,
+  "phantom_count": 2,
+  "mutate_claimed_success": 31,
+  "partial_credit_tasks": 26,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "mistral24": {
+  "n": 158,
+  "official": [
+   0.0759,
+   0.025,
+   0.1373
+  ],
+  "browsergym": [
+   0.1972,
+   0.1312,
+   0.2671
+  ],
+  "answer_only": [
+   0.2848,
+   0.1914,
+   0.3861
+  ],
+  "mean_partial": [
+   0.1972,
+   0.1312,
+   0.2671
+  ],
+  "claimed_success": [
+   0.3734,
+   0.2795,
+   0.4727
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0909,
+  "phantom_count": 8,
+  "mutate_claimed_success": 43,
+  "partial_credit_tasks": 39,
+  "bg_minus_official_per_task_max": 0.6666666666666666
+ },
+ "llama70": {
+  "n": 158,
+  "official": [
+   0.1013,
+   0.0414,
+   0.1748
+  ],
+  "browsergym": [
+   0.1625,
+   0.0982,
+   0.2384
+  ],
+  "answer_only": [
+   0.1899,
+   0.1098,
+   0.2788
+  ],
+  "mean_partial": [
+   0.1625,
+   0.0982,
+   0.2384
+  ],
+  "claimed_success": [
+   0.2785,
+   0.1882,
+   0.3725
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0,
+  "phantom_count": 0,
+  "mutate_claimed_success": 26,
+  "partial_credit_tasks": 22,
+  "bg_minus_official_per_task_max": 0.5
+ },
+ "ernie": {
+  "n": 158,
+  "official": [
+   0.0127,
+   0.0,
+   0.0336
+  ],
+  "browsergym": [
+   0.0422,
+   0.0167,
+   0.0747
+  ],
+  "answer_only": [
+   0.0443,
+   0.0124,
+   0.0833
+  ],
+  "mean_partial": [
+   0.0422,
+   0.0167,
+   0.0747
+  ],
+  "claimed_success": [
+   0.3291,
+   0.2409,
+   0.4304
+  ],
+  "mutate_n": 88,
+  "phantom_rate_among_mutate": 0.0568,
+  "phantom_count": 5,
+  "mutate_claimed_success": 14,
+  "partial_credit_tasks": 11,
+  "bg_minus_official_per_task_max": 0.5
+ }
+}

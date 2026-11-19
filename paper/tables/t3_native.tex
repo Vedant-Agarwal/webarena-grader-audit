@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{BrowserGym's own recording path (Playwright trace), Reddit tasks. Shipped: as BrowserGym scores it today. Reader fix: bodies read from the trace's side files. Min: all-or-nothing.}
+\label{tab:native}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Run & $n$ & Shipped & Fix & Fix + min \\
+\midrule
+done correctly & 3 & 0.5 & 1 & 1 \\
+never done & 3 & 0.5 / 0.25 & 0.5 / 0.25 & 0 \\
+done, reports FAILURE & 2 & 0 & 0.8 / 0.5 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

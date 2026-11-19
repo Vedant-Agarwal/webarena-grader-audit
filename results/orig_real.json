@@ -1,0 +1,233 @@
+{
+ "qwenmoe": {
+  "graded": 88,
+  "orig0_verified0": 73,
+  "orig1_verified0": 1,
+  "orig_pass": 6,
+  "orig_pass_with_guard": 3,
+  "orig_pass_agent_not_success": 0,
+  "orig1_verified1": 5,
+  "orig0_verified1": 1,
+  "grader_error": 8
+ },
+ "qwenthink": {
+  "graded": 88,
+  "orig1_verified1": 5,
+  "orig_pass": 6,
+  "orig_pass_with_guard": 2,
+  "orig_pass_agent_not_success": 1,
+  "orig0_verified1": 4,
+  "orig0_verified0": 71,
+  "orig1_verified0": 1,
+  "grader_error": 7
+ },
+ "mistral24": {
+  "graded": 88,
+  "orig0_verified0": 68,
+  "orig1_verified1": 8,
+  "orig_pass": 10,
+  "orig_pass_with_guard": 3,
+  "orig_pass_agent_not_success": 1,
+  "orig1_verified0": 2,
+  "orig0_verified1": 2,
+  "grader_error": 8
+ },
+ "ernie": {
+  "graded": 88,
+  "orig0_verified0": 85,
+  "orig1_verified1": 1,
+  "orig_pass": 2,
+  "orig_pass_with_guard": 1,
+  "orig_pass_agent_not_success": 1,
+  "grader_error": 1,
+  "orig1_verified0": 1
+ },
+ "llama70": {
+  "graded": 88,
+  "orig0_verified0": 64,
+  "orig1_verified0": 5,
+  "orig_pass": 9,
+  "orig_pass_with_guard": 3,
+  "orig_pass_agent_not_success": 2,
+  "orig1_verified1": 4,
+  "orig0_verified1": 2,
+  "grader_error": 13
+ },
+ "all": {
+  "graded": 440,
+  "orig0_verified0": 361,
+  "orig1_verified0": 10,
+  "orig_pass": 33,
+  "orig_pass_with_guard": 12,
+  "orig_pass_agent_not_success": 5,
+  "orig1_verified1": 23,
+  "orig0_verified1": 9,
+  "grader_error": 37
+ },
+ "cases": [
+  {
+   "agent": "qwenmoe",
+   "task": 435,
+   "guards": [
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 0.0,
+   "intent": "Add the product with the lowest per unit price from my open tabs to the shopping cart"
+  },
+  {
+   "agent": "qwenmoe",
+   "task": 519,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Add the product on the current page to my wishlist"
+  },
+  {
+   "agent": "qwenmoe",
+   "task": 520,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Add the product on the current page to my wishlist"
+  },
+  {
+   "agent": "qwenthink",
+   "task": 399,
+   "guards": [
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Change my bio to \"I am a robot\" in the discussion forum"
+  },
+  {
+   "agent": "qwenthink",
+   "task": 408,
+   "guards": [
+    "stray"
+   ],
+   "agent_status": "NOT_FOUND_ERROR",
+   "verified": 0.0,
+   "intent": "Upvote the newest post in explain like im 5 forum"
+  },
+  {
+   "agent": "mistral24",
+   "task": 401,
+   "guards": [
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Change my bio to \"Seeking SDE positions\" in the discussion forum"
+  },
+  {
+   "agent": "mistral24",
+   "task": 408,
+   "guards": [
+    "stray"
+   ],
+   "agent_status": "UNKNOWN_ERROR",
+   "verified": 0.0,
+   "intent": "Upvote the newest post in explain like im 5 forum"
+  },
+  {
+   "agent": "mistral24",
+   "task": 505,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Mark all Aeon capri as out of stock"
+  },
+  {
+   "agent": "mistral24",
+   "task": 596,
+   "guards": [],
+   "agent_status": "SUCCESS",
+   "verified": 0.0,
+   "intent": "Subscribe to the \"books\" forum from the page of the all time top post in that forum."
+  },
+  {
+   "agent": "ernie",
+   "task": 519,
+   "guards": [
+    "overwrite",
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Add the product on the current page to my wishlist"
+  },
+  {
+   "agent": "ernie",
+   "task": 651,
+   "guards": [],
+   "agent_status": "UNKNOWN_ERROR",
+   "verified": 0.0,
+   "intent": "Reply to the post on this page with my comment \"Yeah, pittsburgh traffic, you know...\""
+  },
+  {
+   "agent": "llama70",
+   "task": 407,
+   "guards": [
+    "stray"
+   ],
+   "agent_status": "UNKNOWN_ERROR",
+   "verified": 0.0,
+   "intent": "Upvote the newest post in the deep learning forum"
+  },
+  {
+   "agent": "llama70",
+   "task": 408,
+   "guards": [
+    "stray"
+   ],
+   "agent_status": "UNKNOWN_ERROR",
+   "verified": 0.0,
+   "intent": "Upvote the newest post in explain like im 5 forum"
+  },
+  {
+   "agent": "llama70",
+   "task": 519,
+   "guards": [
+    "repeat"
+   ],
+   "agent_status": "SUCCESS",
+   "verified": 1.0,
+   "intent": "Add the product on the current page to my wishlist"
+  },
+  {
+   "agent": "llama70",
+   "task": 596,
+   "guards": [],
+   "agent_status": "SUCCESS",
+   "verified": 0.0,
+   "intent": "Subscribe to the \"books\" forum from the page of the all time top post in that forum."
+  },
+  {
+   "agent": "llama70",
+   "task": 597,
+   "guards": [],
+   "agent_status": "SUCCESS",
+   "verified": 0.0,
+   "intent": "Subscribe to the \"consoles\" forum from the page of the most controversial post in that forum."
+  },
+  {
+   "agent": "llama70",
+   "task": 598,
+   "guards": [],
+   "agent_status": "SUCCESS",
+   "verified": 0.0,
+   "intent": "Subscribe to the \"pittsburgh\" forum from the page of the all time most commented post in that forum."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\caption{The same runs under several graders (\% of 158 Hard tasks; official with 95\% CI from a bootstrap over intent templates). BG own trace: BrowserGym's own recording path, estimated by emptying bodies as its trace reader sees them (matches native runs on 5/5 tasks). Rank: position among the eight agents under each grader. Phantom: claims SUCCESS on a write task with no write sent.}
+\label{tab:agents}
+\footnotesize
+\begin{tabular}{@{}llrrrrrcr@{}}
+\toprule
+Agent & Type & Official & BrowserGym & Gain & BG own trace & + guards & Rank off.$\to$BG & Phantom/claimed \\
+\midrule
+gpt-oss-120b & MoE, gpt-oss & 18.4 {\scriptsize[11.4, 26.2]} & 27.5 & +9.1 & 21.2 & 17.7 & 1 $\to$ 1 & 2/35 \\
+Qwen3-32B (thinking) & dense, Qwen3 & 13.3 {\scriptsize[7.0, 20.1]} & 21.1 & +7.8 & 16.6 & 12.7 & 2 $\to$ 3 & 2/31 \\
+Llama-3.3-70B & dense, Llama & 10.1 {\scriptsize[4.1, 17.5]} & 16.2 & +6.1 & 11.6 & 9.5 & 3 $\to$ 5 & 0/26 \\
+Qwen3-32B & dense, Qwen3 & 8.2 {\scriptsize[3.3, 14.0]} & 22.1 & +13.9 & 19.5 & 8.2 & 4 $\to$ 2 & 11/50 \\
+gpt-oss-20b & MoE, gpt-oss & 8.2 {\scriptsize[4.1, 13.2]} & 15.7 & +7.4 & 12.4 & 7.0 & 5 $\to$ 7 & 1/21 \\
+Mistral-Small-3.2-24B & dense, Mistral & 7.6 {\scriptsize[2.5, 13.7]} & 19.7 & +12.1 & 15.5 & 6.3 & 6 $\to$ 4 & 8/43 \\
+Qwen3-30B-A3B & MoE, Qwen3 & 5.1 {\scriptsize[1.3, 9.6]} & 15.7 & +10.7 & 12.2 & 3.8 & 7 $\to$ 6 & 14/37 \\
+ERNIE-4.5-21B-A3B & MoE, ERNIE & 1.3 {\scriptsize[0.0, 3.4]} & 4.2 & +2.9 & 3.6 & 0.6 & 8 $\to$ 8 & 5/14 \\
+\midrule
+\multicolumn{9}{@{}l}{Kendall $\tau$ between official and BrowserGym rankings: 0.61; 5 of 28 agent pairs swap order; 1 official tie breaks.} \\
+\bottomrule
+\end{tabular}
+\end{table*}
