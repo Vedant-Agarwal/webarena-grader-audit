@@ -19,6 +19,8 @@ WebArena evaluator), Playwright 1.64 (recording) and 1.44 (BrowserGym native).
 
 ## 2. Raw runs
 
+**Not yet attached:** the archives will be added to this repository as release assets; see the note in `README.md`.
+
 Per-task logs (`agent_response.json`, `network.har` with full bodies, `steps.json`) are in the GitHub releases
 `runs-20261103` and `runs-20261104` (checksums in `archive/SHA256SUMS*`). Extract into `runs/`:
 
