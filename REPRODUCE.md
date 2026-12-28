@@ -7,7 +7,8 @@ files in `results/`; the commands below regenerate them from the raw runs.
 ## 1. Environments (Python 3.12)
 
 ```bash
-uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -r requirements.txt
+# --no-deps: requirements.txt is a full pinned list, and the two graders pin different Playwright versions
+uv venv .venv --python 3.12 && uv pip install --no-deps --python .venv/bin/python -r requirements.txt
 .venv/bin/python -m playwright install chromium
 # BrowserGym's own path pins Playwright 1.44; kept separate
 uv venv .venv-native --python 3.12 && uv pip install --python .venv-native/bin/python -r requirements-native.txt

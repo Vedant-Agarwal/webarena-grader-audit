@@ -8,6 +8,11 @@ logs/
 __pycache__/
 # raw run logs are archived separately (see runs/README.md); small summaries are tracked
 runs/**/network.har
+# the nine small correct runs the demo uses are tracked; its working copies are not
+!runs/demo/*/network.har
+runs/demo-src/
+runs/demo-var/
+runs/demo-var2/
 archive/*.tar.gz
 .venv-native/
 

@@ -1,0 +1,16 @@
+{
+ "id": "webarena-643",
+ "error": null,
+ "steps": [
+  {
+   "action": "navigate",
+   "ok": true,
+   "sec": 2.36
+  },
+  {
+   "action": "evaluate",
+   "ok": true,
+   "sec": 1.32
+  }
+ ]
+}
