@@ -122,10 +122,11 @@ Oracle traces, all sites (147 that pass officially; mutant n as in Addendum 2):
 | extra_write | 73 / 73 | **0** | 73 | 73 |
 
 Min aggregation removes all of BrowserGym's partial credit (it then equals the official verdict on every trace).
-The guards close the two official escapes with no false fails on correct or equivalent traces.
+The guards close the two official escapes with no false fails on correct or equivalent scripted traces. On real
+agent runs the repeat guard does reject correct passes: see the correction under "Other cross-agent results".
 
 Agent runs: no Qwen pass changes (13/158). gpt-oss drops from 13 to 11: task 435 (cart add posted 5 times)
-and task 466 (wish-list add posted 4 times; whether the extra adds changed the wish list is not checked).
+and task 466 (wish-list add posted 4 times; checked 2026-12-21: the wish-list quantity ended at 3).
 Agent-pass mutants (`runs/agentpass-var`) behave like the oracle ones.
 
 Matching notes: the official grader ignores the query string and a trailing slash, so the guards do too (an
@@ -264,7 +265,13 @@ failure (the original grader does not read the report on write tasks); 3 skip a 
 (subscribe "from the page of the post"). 37 grader errors (new Reddit post pages never reach "load" on this image).
 
 **Other cross-agent results.** Official passes containing a repeated or overwritten write: 10 of 114 across the
-eight agents (patched grader 114 -> 104). Side-effect writes on write tasks where the agent wrote anything: 47 of
+eight agents (patched grader 114 -> 104). **Correction (2026-12-21):** these 10 were checked one by one against
+the recordings. Only 2 contain a real extra change (gpt-oss-20b task 435, cart quantity 7 -> 11; task 466,
+wish-list quantity ended at 3). The other 8 are harmless repeats: the same bio text submitted again (399, 401),
+Magento's two-step wish-list add ending at quantity 1 (519 and 520, 5 runs), and one save sent twice with the
+right final state (505). So on real runs the repeat guard rejects 8 correct passes, and "no false fails" holds
+only for the scripted traces in Addendum 3. The check was done with an AI assistant from the recordings; it is
+not an independent human label. Side-effect writes on write tasks where the agent wrote anything: 47 of
 270 (17%). BrowserGym's own recording path: 5 of 84 correct MUTATE passes keep full credit. Both LLM judges on
 all eight (kappa 0.60-0.90). Structure is shared across families: write-route overlap 0.85 within vs 0.87 across
 families, same failure kind 0.75 vs 0.70; the dominant failure for every agent is sending no write at all.
